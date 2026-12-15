@@ -94,3 +94,13 @@
   ```bash
   python3 -c "from PIL import Image; Image.open('assets/img/x.jpg').save('assets/img/x.webp', quality=80, method=6)"
   ```
+
+## آماده‌سازی عکس نمونه‌کار
+
+اگر بانک خصوصی hyperfab-media کنار ریپوی سایت قرار دارد، شناسهٔ عکس دارای مجوز site را از catalog.json به جای KEY قرار دهید و از ریشهٔ سایت اجرا کنید.
+
+```sh
+python3 ../hyperfab-media/media.py export KEY site assets/img/portfolio
+```
+
+خروجی WebP را بازبینی کنید و برای نمایش در صفحه، مسیر محلی و متن جایگزین توصیفی بنویسید. فایل اصلی، فهرست خصوصی و لینک دانلود خصوصی را در سایت قرار ندهید.
