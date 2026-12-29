@@ -20,7 +20,11 @@
   function trackOrderSiteClick(event) {
     const link = event.target.closest('a[href]');
     if (!link || event.defaultPrevented) return;
+    if (link.protocol === 'mailto:') gtag('event', 'support_click', {channel: 'email', language: document.documentElement.lang});
     if (link.protocol !== 'https:' && link.protocol !== 'http:') return;
+    const channel = {"wa.me": "whatsapp", "t.me": "telegram"}[link.hostname];
+    if (channel) gtag("event", "support_click", {channel, language: document.documentElement.lang});
+    if (link.hostname === "hyperfab.ir" && link.pathname === "/order/" && link.searchParams.get("m") === "fdm") gtag("event", "fdm_quote_click", {language: document.documentElement.lang});
     if (link.hostname !== 'hyperfab.ir' && link.hostname !== 'www.hyperfab.ir') return;
 
     gtag('event', 'order_site_click', { link_domain: link.hostname });

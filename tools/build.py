@@ -33,6 +33,7 @@ import guides as guides_pkg  # noqa: E402
 from stock import MEDIA, PAGE_TOPICS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+import markets_v1 as market
 TODAY = date.today().isoformat()
 ORG_ID = MAIN + '/#organization'
 # شماره‌ها در پیوند tel: به قالب E.164 و بدون جداکننده
@@ -246,7 +247,7 @@ def head(c, page, depth):
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="fa" href="{fa_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
-<link rel="alternate" hreflang="x-default" href="{fa_url}">
+{market.ar_link(fa_url)}<link rel="alternate" hreflang="x-default" href="{fa_url}">
 <meta property="og:type" content="{page.get('og_type', 'website')}">
 <meta property="og:site_name" content="{e(c['brand_name'])}">
 <meta property="og:locale" content="{c['og_locale']}">
@@ -323,6 +324,7 @@ def header(c, page, depth):
 		<nav class="main-nav" id="hfNav" aria-label="{e(c['menu_main'])}"><ul>{nav}</ul></nav>
 		<div class="head-actions">
 			<a class="order-btn" href="{MAIN}/order/">{icon('box', 17)} {e(c['order_short'])}</a>
+			<a style="font-weight:700;color:white" href="{rel(depth,'ar/')}" lang="ar">العربية</a>
 			<a class="icon-btn lang-btn" href="{alt_href}" hreflang="{c['alt_lang']}" lang="{c['alt_lang']}" aria-label="{e(c['alt_lang_name'])}" title="{e(c['alt_lang_name'])}">{c['alt_lang_code']}</a>
 		</div>
 	</div>
@@ -730,6 +732,9 @@ def home_cta(c):
 def page_home(c):
     depth = c['depth_home']
     h = c['home']
+    i = int(c['lang']=='en')
+    h = dict(h, h1=market.titles[i][0], lead=['قیمت را آنلاین ببینید و همان‌جا سفارش دهید.','Get an online quote and place your order.'][i],
+             p=market.copy[i][0], btn1=['قیمت و سفارش آنلاین FDM','Quote and order FDM'][i])
     svc_base = rel(depth, c['home_rel'] + 'services/')
     sep = '، ' if c['lang'] == 'fa' else ', '
     tag_svcs = sep.join(f'<a href="{svc_base}#{s["key"]}">{e(s["title"])}</a>' for s in c['services'])
@@ -740,11 +745,8 @@ def page_home(c):
 			<h1>{e(h['h1'])}</h1>
 			<p class="hero-lead">{e(h['lead'])}</p>
 			<p>{h['p']}</p>
-			<div class="taglist"><span class="tl-h">{e(h['tl_services'])}</span> {tag_svcs}</div>
-			<div class="taglist"><span class="tl-h">{e(h['tl_tools'])}</span> <a href="#estimator">{e(c['est_name'])}</a>{c['sep']}<a href="#tekeyab">{e(c['tek_name'])}</a></div>
-			<div class="taglist"><span class="tl-h">{e(h['tl_mats'])}</span> {e(h['mats'])}</div>
 			<div class="hero-btns">
-				<a class="btn-red" href="{MAIN}/order/">{icon('box', 18)} {e(h['btn1'])}</a>
+				<a class="btn-red" href="{market.order}">{icon('box', 18)} {e(h['btn1'])}</a>
 				<a class="btn-ghost" href="{rel(depth, c['est_rel'])}">{e(h['btn2'])}</a>
 			</div>
 		</div>
@@ -752,6 +754,7 @@ def page_home(c):
 	</div>
 </section>
 
+<div class="wrap"><div class="taglist" style="display:flex;flex-wrap:wrap;gap:16px;padding:20px 0;font-weight:700">{market.menu(i,0).replace('class="jobs"', 'style="display:contents"').replace('<a href', '<a style="color:#912233" href')}</div></div>
 <section class="block" id="summary">
 	<div class="wrap">
 		<div class="hf-panel about-panel summary-panel">
@@ -1716,7 +1719,7 @@ def build_lang(c):
     return pages
 
 
-def sitemap(pages):
+def sitemap(pages, extra_urls):
     by_path = {p['path']: p for p in pages}
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
@@ -1728,6 +1731,7 @@ def sitemap(pages):
                    f'<xhtml:link rel="alternate" hreflang="fa" href="{SITE}{fa["path"]}"/>'
                    f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}{en["path"]}"/>'
                    f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{fa["path"]}"/></url>')
+    out.extend(f'  <url><loc>{u}</loc></url>' for u in extra_urls)
     out.append('</urlset>\n')
     write('sitemap.xml', '\n'.join(out))
 
@@ -2082,9 +2086,13 @@ def main():
         for p in ['page_home'] + ['page_' + k for k in c['tool_keys']]:
             c[p]['lang'] = c['lang']
         pages += build_lang(c)
-    sitemap(pages)
+    extra_urls = market.generate(write)
+    sitemap(pages, extra_urls)
     llms_full((content_en.C, content_fa.C))
     llms_index(guides['fa'], guides['en'], projects['fa'], projects['en'])
+    with open(os.path.join(ROOT,'llms-full.txt'),'a',encoding='utf8') as f:
+        for u in extra_urls:
+            f.write('\n'+u+'\n'+" ".join(re.sub('<[^>]*>', ' ', WRITTEN[u[len(SITE)+1:]+'index.html'].split('<main>')[1]).split())+'\n')
     purge_css()
     check_links()
     if WARNINGS:
