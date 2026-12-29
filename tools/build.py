@@ -2107,6 +2107,8 @@ def main():
             c[p]['lang'] = c['lang']
         pages += build_lang(c)
     extra_urls = arabic.generate(pages,WRITTEN,write,market)
+    import technical_v3
+    extra_urls.extend(technical_v3.generate(pages, WRITTEN, write))
     sitemap(pages)
     llms_full((content_en.C, content_fa.C))
     llms_index(guides['fa'], guides['en'], projects['fa'], projects['en'])

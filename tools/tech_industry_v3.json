@@ -1,0 +1,226 @@
+{
+  "cnc-turning": [
+    [
+      "تراش CNC تیراژی",
+      "سفارش تراش CNC تیراژی قطعات برنجی، آلومینیومی و فولادی",
+      "در تراش، قطعه می‌چرخد و ابزار قطر بیرونی، سوراخ، شیار و پیشانی را شکل می‌دهد. برای ساخت بوش و محور در تیراژ، نمونه‌ی نخست مبنای بررسی انطباق پیش از ساخت کل سری است.",
+      "گرید ماده، تعداد، قطرهای جفت‌شونده و زبری سطح را مشخص کنید. اگر دو قطر باید حول یک محور بچرخند، مبنا و حد مجاز لنگی را روی نقشه بیاورید.",
+      "مدل STEP و نقشه‌ی PDF ابعاددار با مشخصات رزوه، تلرانس‌ها و شماره‌ی بازنگری بفرستید.",
+      "بستن بوش نازک با فشار زیاد می‌تواند سوراخ را بیضی کند. فشار مناسب و کنترل قطر پس از آزاد کردن قطعه این خطا را آشکار می‌کند.",
+      "مثال فرضی برای ۳۰۰ بوش برنجی به طول ۲۰ میلی‌متر با قطر بیرونی ۱۸ و سوراخ ۱۲ میلی‌متر، حدود مجاز سوراخ را با توجه به محور مقابل تعیین کنید.",
+      "آیا یک تلرانس برای تمام ابعاد مناسب است؟ معمولاً خیر. دقت بالا را به سطوحی محدود کنید که روی عملکرد اثر دارند."
+    ],
+    [
+      "Batch CNC turning",
+      "Ordering batch CNC turning for brass, aluminium and steel parts",
+      "The workpiece rotates while a tool forms diameters, bores, grooves and faces. For a production run of bushes or shafts, verify the fit on a first article before releasing the batch.",
+      "Specify the grade, quantity, mating diameters and surface finish. If two diameters must run about a common axis, indicate a datum and acceptable runout.",
+      "Send a STEP model and dimensioned PDF with thread details, tolerances and revision number.",
+      "Excessive clamping pressure can distort a thin bush. Control the grip and measure the bore again after releasing the part.",
+      "Illustrative example for 300 brass bushes, each 20 mm long with an 18 mm outside diameter and 12 mm bore. Choose bore limits to suit the mating shaft.",
+      "Should every dimension have the same tolerance? Usually no. Reserve tight limits for surfaces that affect function."
+    ],
+    [
+      "خراطة CNC بالكميات",
+      "طلب خراطة قطع البراص والألمنيوم والفولاذ بالكميات باستخدام CNC",
+      "تدور القطعة بينما تشكّل أداة الخراطة الأقطار والثقوب والمجاري والأوجه. عند إنتاج دفعة من الجلب أو المحاور، افحص تركيب القطعة الأولى مع نظيرتها قبل اعتماد إنتاج الدفعة كاملة.",
+      "حدّد درجة المادة والعدد وأقطار التزاوج وخشونة السطح. إذا وجب دوران قطرين حول محور واحد، فبيّن المرجع وحدّ الانحراف الدوراني المسموح على الرسم.",
+      "أرسل نموذج STEP ورسماً بصيغة PDF يبيّن الأبعاد وتفاصيل السنّ والسماحيات ورقم المراجعة.",
+      "قد يتشوّه ثقب الجلبة الرقيقة ويصبح بيضوياً عند الضغط الزائد أثناء التثبيت. اضبط ضغط التثبيت وافحص القطر مجدداً بعد تحرير القطعة.",
+      "مثال توضيحي لطلب 300 جلبة من النحاس الأصفر (البراص)، طول كل منها 20 مم وقطرها الخارجي 18 مم وقطر الثقب 12 مم. حدّد سماحية الثقب بحسب المحور المقابل.",
+      "هل أضع السماحية نفسها لكل الأبعاد؟ لا في العادة. خصّص السماحيات الضيقة للأسطح التي تؤثر في أداء القطعة."
+    ]
+  ],
+  "tube-laser-cutting": [
+    [
+      "لیزر قوطی، پروفیل و لوله",
+      "راهنمای سفارش برش لیزر لوله و پروفیل برای ساخت فریم تیراژی",
+      "در برش لیزری مقاطع، دستگاه مسیر برش را روی وجه‌های مختلف دنبال می‌کند. اجرای سوراخ، شیار و برش انتهایی در یک برنامه، مونتاژ تکراری فریم‌ها را ساده‌تر می‌کند.",
+      "ابعاد خارجی مقطع، ضخامت دیواره، جنس، طول هر قطعه و تعداد را بنویسید. جای درز جوش داخلی در عبور قطعه‌ی دیگر از داخل لوله اهمیت دارد.",
+      "مدل STEP یا IGES و نقشه‌ی PDF را همراه با جهت وجه مرجع، زاویه‌ی انتها و فاصله‌ی سوراخ‌ها از مبنا بفرستید.",
+      "اگر سوراخ روی قوس گوشه‌ی قوطی بیفتد، شکل دهانه تغییر می‌کند. شعاع واقعی مقطع را بررسی کنید و لبه‌ی سوراخ را روی سطح تخت نگه دارید.",
+      "مثال فرضی برای ۴۰ فریم با دو عضو ۶۰۰ میلی‌متری و دو عضو ۴۰۰ میلی‌متری، فهرست برش شامل ۸۰ قطعه از هر طول است.",
+      "آیا ابعاد اسمی قوطی کافی است؟ برای اتصال زبانه و شیار، نمونه‌ی واقعی و لقی لازم را هم بررسی کنید."
+    ],
+    [
+      "Tube and profile laser cutting",
+      "Ordering tube and box section laser cutting for production frames",
+      "The laser follows a programmed path across several faces of a section. Combining holes, slots and end cuts in one program simplifies repeat assembly of frames.",
+      "Specify the outside dimensions, wall thickness, metal grade, cut lengths and quantities. An internal weld seam matters when another member slides inside the tube.",
+      "Send STEP or IGES geometry and a PDF identifying the reference face, end angles and hole positions measured from the datum.",
+      "A hole crossing a rounded corner can change shape. Check the actual corner radius and keep the opening on the flat face.",
+      "Illustrative example for 40 frames with two 600 mm rails and two 400 mm rails each. The cut list calls for 80 pieces of each length.",
+      "Are nominal dimensions enough? For tab and slot joints, also check actual stock and required clearance."
+    ],
+    [
+      "قص الأنابيب والبروفيلات بالليزر",
+      "طلب قص التيوبات والبوكس بالليزر لتصنيع الهياكل بالكميات",
+      "يتبع الليزر مساراً مبرمجاً على عدة أوجه للمقطع. يسهل تنفيذ الثقوب والشقوق وقص الأطراف ضمن برنامج واحد تجميع الإطارات المتكررة وتطابق مواضع التثبيت بين القطع.",
+      "حدّد الأبعاد الخارجية وسماكة الجدار ودرجة المعدن والأطوال والعدد. انتبه إلى موضع خط اللحام الداخلي إذا كان هناك جزء آخر ينزلق داخل الأنبوب.",
+      "أرسل نموذج STEP أو IGES ورسماً بصيغة PDF يحدّد الوجه المرجعي وزوايا الأطراف ومواضع الثقوب من المرجع.",
+      "إذا امتد الثقب إلى انحناء زاوية البوكس فقد تتغيّر هيئة الفتحة. تحقّق من نصف قطر الزاوية الفعلي وأبقِ حافة الثقب على الوجه المسطّح.",
+      "مثال توضيحي لطلب 40 إطاراً، كل إطار يضم قطعتين بطول 600 مم وقطعتين بطول 400 مم. تحتاج قائمة القصّ إلى 80 قطعة من كل طول.",
+      "هل تكفي الأبعاد الاسمية للبوكس؟ لوصلات اللسان والشق، تحقّق أيضاً من أبعاد الخام الفعلية والخلوص المطلوب."
+    ]
+  ],
+  "punching": [
+    [
+      "پانچ ورق و لوله",
+      "سفارش پانچ ورق و لوله و مقایسه‌ی هزینه‌ی قالب با برش لیزر",
+      "در پانچ، سنبه با فشار پرس از میان ورق یا دیواره‌ی لوله عبور می‌کند و بخش بریده‌شده را به داخل ماتریس می‌راند. تکرار یک الگو در تعداد زیاد می‌تواند هزینه‌ی قالب را توجیه کند.",
+      "جنس، ضخامت، شکل و تعداد سوراخ‌ها، فاصله از لبه و تیراژ را مشخص کنید. این موارد در تعیین نیروی پرس، لقی قالب و تعداد ضربه‌ها اثر دارند.",
+      "برای ورق، فایل DXF با مقیاس واقعی و برای لوله مدل STEP بفرستید. روی نقشه‌ی PDF جهت مجاز پلیسه و مبنای اندازه‌گیری را نشان دهید.",
+      "نبود تکیه‌گاه مناسب ممکن است لوله را تخت کند. پیش از تولید، تغییر شکل مقطع و پلیسه‌ی نمونه‌ی آزمایشی را کنترل کنید.",
+      "مثال فرضی برای ۵۰۰ ورق با ۸ سوراخ ۶ میلی‌متری، مجموع سوراخ‌ها ۴۰۰۰ است. قالب چندسنبه می‌تواند تعداد ضربه‌ها را کاهش دهد.",
+      "آیا پانچ همیشه ارزان‌تر است؟ برای طرح متغیر یا تعداد کم، قیمت لیزر را هم بگیرید."
+    ],
+    [
+      "Sheet and tube punching",
+      "Ordering punched sheet and tube and comparing tooling costs with laser cutting",
+      "A press drives a punch through sheet or tube wall into a die, removing a slug. Repeating one pattern over many parts can justify dedicated tooling.",
+      "Specify material, thickness, hole shape and count, edge distances and batch size. These affect press force, die clearance and stroke count.",
+      "Provide a full-scale DXF for sheet or a STEP model for tube. Mark the acceptable burr side and inspection datum on a PDF.",
+      "Insufficient support can flatten a tube. Check section distortion and burrs on a trial piece before production.",
+      "Illustrative example for 500 sheets with eight 6 mm holes each. That makes 4,000 holes, but a multiple punch die can reduce the stroke count.",
+      "Is punching always cheaper? For changing designs or small quantities, obtain a laser cutting quote as well."
+    ],
+    [
+      "تخريم الصاج والأنابيب",
+      "طلب تخريم الصفائح والأنابيب ومقارنة كلفة القالب بالقصّ بالليزر",
+      "يدفع المكبس اللكمة عبر الصاج أو جدار الأنبوب إلى فتحة القالب فتُفصل قطعة المعدن الصغيرة. عند تكرار نمط واحد على عدد كبير من القطع قد يبرّر التوفير تكلفة قالب مخصّص.",
+      "حدّد المادة والسماكة وشكل الثقوب وعددها وبُعدها عن الحافة وحجم الدفعة. تؤثر هذه التفاصيل في قوة المكبس وخلوص القالب وعدد الضربات.",
+      "أرسل DXF بالحجم الحقيقي للصفائح أو نموذج STEP للأنابيب. حدّد على رسم PDF الجهة المسموح بظهور الزوائد عليها ومرجع القياس.",
+      "قد يتسطّح الأنبوب إذا لم يُسند جيداً. افحص تشوّه المقطع والزوائد في عيّنة تجريبية قبل الإنتاج.",
+      "مثال توضيحي لطلب 500 صفيحة في كل منها ثمانية ثقوب بقطر 6 مم. المجموع 4000 ثقب، ويمكن تقليل عدد الضربات باستخدام قالب متعدد اللكمات.",
+      "هل التخريم أوفر دائماً؟ للتصاميم المتغيرة أو الكميات القليلة، اطلب أيضاً عرض سعر للقصّ بالليزر."
+    ]
+  ],
+  "thread-rolling": [
+    [
+      "رولینگ رزوه",
+      "سفارش رولینگ رزوه روی شفت فولادی و استیل برای تولید پیچ",
+      "در رولینگ، غلتک‌ها با فشار روی سطح شفت، فلز را از ریشه به تاج رزوه جابه‌جا می‌کنند. به همین دلیل قطر خام پیش از رولینگ از قطر بیرونی رزوه‌ی نهایی کوچک‌تر است.",
+      "گرید، سختی، گام، جهت رزوه، طول رزوه و کلاس انطباق را تعیین کنید. شکل‌پذیری ماده و دسترسی غلتک تا کنار پله‌ی شفت بر امکان اجرا اثر دارند.",
+      "در نقشه‌ی PDF کنار مدل STEP، محل شروع و پایان رزوه، طول مفید و مشخصات پوشش نهایی را بیاورید.",
+      "خام بیش از حد بزرگ ممکن است به پرشدن بیش از اندازه‌ی قالب منجر شود. قطر خام را با آزمون روی نمونه و کنترل با گیج رزوه تثبیت کنید.",
+      "مثال فرضی برای سفارش ۲۰۰ شفت با رزوه‌ی M10×1.5 و طول مفید ۲۵ میلی‌متر، عدد ۱۰ قطر اسمی رزوه است و قطر خام را تعیین نمی‌کند.",
+      "آیا شفت را پیشاپیش سنگ بزنیم؟ ابتدا قطر خام و حدود مجاز آن را با سازنده هماهنگ کنید."
+    ],
+    [
+      "Thread rolling",
+      "Ordering rolled threads on stainless and carbon steel shafts",
+      "Rolls displace metal from the thread root towards the crest. This explains why the starting blank diameter is smaller than the finished outside diameter of the thread.",
+      "Specify grade, hardness, pitch, handedness, thread length and fit class. Material ductility and access for the rolls near a shaft shoulder affect feasibility.",
+      "Supply a STEP model and PDF showing thread limits, usable length and any final coating.",
+      "Oversized blanks can overfill the dies. Establish the diameter on trial pieces and verify the resulting thread with a suitable gauge.",
+      "Illustrative example for 200 shafts with M10×1.5 threads and a usable thread length of 25 mm. The 10 mm dimension is nominal and does not specify the rolling blank diameter.",
+      "Should I grind the shafts beforehand? Agree on the blank diameter and its tolerance with the manufacturer first."
+    ],
+    [
+      "درفلة السنّ",
+      "طلب درفلة سنون البراغي على محاور الفولاذ والستانلس",
+      "تضغط أسطوانات الدرفلة على سطح المحور فيتحرّك المعدن من جذر السنّ إلى قمّته. لذلك يكون قطر الخام قبل الدرفلة أصغر من القطر الخارجي للسنّ النهائي.",
+      "حدّد درجة الفولاذ والصلادة وخطوة السنّ واتجاهه وطوله وفئة التزاوج. تؤثر قابلية المعدن للتشكيل وإمكانية وصول الأسطوانات إلى كتف المحور في نجاح العملية.",
+      "أرسل نموذج STEP مع رسم PDF يبيّن بداية السنّ ونهايته والطول المفيد وأي طلاء نهائي مطلوب.",
+      "قد يملأ الخام الكبير تجاويف القالب أكثر من اللازم. اضبط قطر الخام على قطع تجريبية وافحص السنّ الناتج بمقياس مناسب.",
+      "مثال توضيحي لطلب 200 محور بسنّ M10×1.5 وطول مفيد 25 مم. يشير الرقم 10 إلى القطر الاسمي بالملّيمتر ولا يحدّد قطر الخام المطلوب للدرفلة.",
+      "هل أجهّز المحاور بالتجليخ مسبقاً؟ اتفق أولاً مع المصنّع على قطر الخام وحدود السماحية قبل بدء التجليخ."
+    ]
+  ],
+  "wire-cut": [
+    [
+      "وایرکات",
+      "سفارش وایرکات فولاد سخت‌کاری‌شده و قطعات دقیق قالب",
+      "در وایرکات، جرقه‌های الکتریکی بین سیم و قطعه مقدار کمی از فلز را برمی‌دارند. این روش برای برش عبوری در ماده‌ی رسانا، به‌ویژه فولاد سخت‌کاری‌شده و قطعات ظریف، کاربرد دارد.",
+      "ضخامت، سختی، جنس، زبری مورد نیاز و تلرانس ابعاد را تعیین کنید. طول مسیر و تعداد پاس‌های پرداخت روی زمان برش اثر دارند.",
+      "مسیر دوبعدی را در DXF با مقیاس واقعی بفرستید و در نقشه‌ی PDF محل سوراخ شروع، جهت برش مخروطی و سمت قطعه‌ی قابل نگهداری را مشخص کنید.",
+      "گوشه‌ی داخلی کاملاً تیز حاصل نمی‌شود. شعاع سیم و فاصله‌ی جرقه را در طراحی لحاظ کنید تا قطعه‌ی جفت‌شونده به گوشه گیر نکند.",
+      "مثال فرضی برای صفحه‌ی فولادی به ضخامت ۱۵ میلی‌متر با دو پنجره‌ی بسته‌ی مستقل، دو محل عبور سیم در بخش دورریز در نظر بگیرید.",
+      "آیا هر برشی سوراخ شروع می‌خواهد؟ وقتی سیم از لبه‌ی بیرونی وارد می‌شود معمولاً نیازی به سوراخ نیست."
+    ],
+    [
+      "Wire EDM",
+      "Ordering wire EDM for hardened steel and precision die components",
+      "Electrical sparks remove tiny amounts of metal across a gap between the wire and the part. This process suits through cuts in conductive material, particularly hardened steel and delicate components.",
+      "Specify thickness, hardness, material, surface finish and dimensional tolerances. Cut length and the number of finishing passes influence machining time.",
+      "Supply a full-scale DXF profile and a PDF identifying start holes, taper direction and which side of the cut to retain.",
+      "Inside corners have a finite radius. Allow for wire radius and spark gap to avoid interference with a mating part.",
+      "Illustrative example for a 15 mm thick steel plate with two separate closed windows. Plan two threading holes in the waste regions.",
+      "Does every cut require a start hole? A cut entering from an accessible outer edge usually needs none."
+    ],
+    [
+      "القطع بالسلك",
+      "طلب قطع الفولاذ المقسّى وأجزاء القوالب الدقيقة بالواير كت",
+      "تزيل الشرارات الكهربائية كميات صغيرة من المعدن عبر الفجوة بين السلك والقطعة. تناسب هذه العملية القطع النافذ عبر كامل سماكة المواد الموصلة للكهرباء، خصوصاً الفولاذ المقسّى والأجزاء الدقيقة.",
+      "حدّد السماكة والصلادة ونوع المادة وخشونة السطح وسماحيات الأبعاد. يؤثر طول مسار القطع وعدد تمريرات التشطيب في مدة التشغيل.",
+      "أرسل المسار ثنائي الأبعاد بصيغة DXF وبالحجم الحقيقي، ورسم PDF يوضّح ثقوب البداية واتجاه الميل والجانب المطلوب الاحتفاظ به من القطعة.",
+      "للزاوية الداخلية نصف قطر محدود. راعِ نصف قطر السلك وفجوة الشرارة حتى لا تصطدم القطعة المقابلة بالزاوية عند التركيب.",
+      "مثال توضيحي لصفيحة فولاذية بسماكة 15 مم فيها فتحتان مغلقتان مستقلتان. حدّد موضعين لتمرير السلك داخل الجزأين المراد استبعادهما.",
+      "هل يحتاج كل مسار إلى ثقب بداية؟ لا يحتاج القطع الذي يبدأ من حافة خارجية يمكن الوصول إليها إلى ثقب عادةً."
+    ]
+  ],
+  "injection-molding": [
+    [
+      "قالب‌سازی و تزریق پلاستیک",
+      "سفارش ساخت قالب تزریق پلاستیک و برآورد هزینه‌ی تولید قطعه",
+      "در تزریق، پلیمر مذاب در حفره‌های قالب شکل می‌گیرد و پس از خنک شدن بیرون می‌آید. هزینه‌ی ساخت قالب بین قطعات تقسیم می‌شود و تعداد سفارش روی صرفه‌ی اقتصادی روش اثر دارد.",
+      "گرید پلیمر، رنگ، وزن تقریبی، تیراژ سالانه و سطوح ظاهری را تعیین کنید. نوع پلیمر بر جمع‌شدگی و شرایط خروج قطعه از قالب اثر می‌گذارد.",
+      "مدل STEP و نقشه‌ی PDF را با ابعاد بحرانی، سطوح نمایان و محل‌های غیرمجاز اثر راهگاه و پین پران بفرستید.",
+      "افزایش موضعی ضخامت می‌تواند فرورفتگی ایجاد کند. برای افزایش سفتی، امکان استفاده از دنده‌ی تقویتی به جای دیواره‌ی ضخیم را بررسی کنید.",
+      "مثال فرضی برای ۱۰ هزار قطعه و قالب دوحفره‌ای، در صورت سالم بودن هر دو خروجی دست‌کم ۵ هزار چرخه لازم است. ضایعات و تنظیم اولیه جداگانه محاسبه می‌شوند.",
+      "آیا نمونه‌ی چاپی کافی است؟ برای ارزیابی فرم مفید است، ولی جمع‌شدگی واقعی را باید روی نمونه‌ی تزریقی سنجید."
+    ],
+    [
+      "Injection moulding",
+      "Ordering plastic injection moulds and estimating production costs",
+      "Molten polymer fills mould cavities and solidifies before ejection. The cost of building the mould is spread over the parts produced, so demand affects the economics of the process.",
+      "Identify resin grade, colour, estimated weight, annual volume and cosmetic faces. Resin choice affects shrinkage and how the part releases.",
+      "Submit STEP geometry and a PDF marking critical dimensions, visible faces and areas where gate or ejector marks are unacceptable.",
+      "A local increase in thickness can leave sink marks. Consider ribs for stiffness instead of making a whole wall thicker.",
+      "Illustrative example for 10,000 parts from a two-cavity mould. At two accepted parts per cycle, at least 5,000 cycles are necessary. Allow separately for setup and rejects.",
+      "Is a printed prototype sufficient? It helps assess shape, but check actual mould shrinkage on an injection moulded sample."
+    ],
+    [
+      "حقن البلاستيك",
+      "طلب تصنيع قالب حقن البلاستيك وتقدير كلفة إنتاج القطعة",
+      "يملأ البوليمر المنصهر تجاويف القالب ويبرد قبل إخراج القطعة. تتوزّع تكلفة صنع القالب على القطع المنتجة، لذا تؤثر الكمية المتوقعة في جدوى اعتماد الحقن للمشروع.",
+      "حدّد درجة البوليمر واللون والوزن التقريبي والكمية السنوية والأسطح الظاهرة. يؤثر اختيار المادة في الانكماش وطريقة خروج القطعة من القالب.",
+      "أرسل نموذج STEP ورسم PDF يبيّن الأبعاد الحرجة والأوجه الظاهرة والمناطق التي لا يُسمح فيها بآثار بوابة الحقن أو دبابيس الطرد.",
+      "قد تؤدي زيادة السماكة موضعياً إلى ظهور انخفاض على السطح. ادرس استخدام أضلاع تقوية بدلاً من زيادة سماكة الجدار كاملاً.",
+      "مثال توضيحي لإنتاج 10000 قطعة بقالب فيه تجويفان. عند قبول القطعتين في كل دورة، نحتاج إلى 5000 دورة على الأقل، وتُحسب التجارب والقطع المرفوضة بشكل منفصل.",
+      "هل يكفي نموذج مطبوع؟ يفيد لفحص الشكل، لكن يجب قياس الانكماش الفعلي على عيّنة مصنّعة بالحقن."
+    ]
+  ],
+  "aluminium-extrusion": [
+    [
+      "اکستروژن آلومینیوم",
+      "سفارش پروفیل آلومینیومی با مقطع اختصاصی و محاسبه‌ی وزن سفارش",
+      "در اکستروژن، آلومینیوم گرم از قالب عبور می‌کند و پروفیلی با مقطع ثابت می‌سازد. سوراخ عرضی و شیار موضعی معمولاً بعد از تولید شاخه با ماشین‌کاری ایجاد می‌شوند.",
+      "آلیاژ، وضعیت عملیات حرارتی، طول شاخه، ضخامت دیواره‌ها و مقدار سفارش را اعلام کنید. تفاوت شدید ضخامت‌ها می‌تواند جریان فلز در قالب را نامتعادل کند.",
+      "مقطع را در فایل DXF با مقیاس واقعی بفرستید. روی نقشه‌ی PDF سطوح نمایان، ابعاد اتصال، نوع پوشش و حدود مجاز تاب را نشان دهید.",
+      "برای کاهش خطر پیچش در پروفیل نامتقارن، توزیع ضخامت و امکان اصلاح هندسه را پیش از ساخت قالب با طراح مرور کنید.",
+      "مثال فرضی برای ۱۰۰ شاخه‌ی ۳ متری با جرم واحد طول ۰٫۸ کیلوگرم بر متر، وزن خالص ۲۴۰ کیلوگرم است. پرت برش در این عدد نیست.",
+      "آیا این عدد حداقل سفارش است؟ خیر، حداقل تولید را باید برای همان مقطع و آلیاژ استعلام کرد."
+    ],
+    [
+      "Aluminium extrusion",
+      "Ordering custom aluminium extrusions and calculating net order weight",
+      "Heated aluminium flows through a die to create a constant cross section. Transverse holes and local slots usually require machining after extrusion.",
+      "Specify alloy, temper, bar length, wall thicknesses and order volume. Large thickness changes can unbalance metal flow through the die.",
+      "Provide a full-scale DXF section. Mark visible faces, mating dimensions, coating requirements and permissible twist on a PDF.",
+      "For asymmetric sections, review wall distribution and possible geometry changes with the die designer before tooling to reduce the risk of twisting.",
+      "Illustrative example for 100 bars, each 3 m long and weighing 0.8 kg per metre. Net mass is 240 kg before allowing for cutting waste.",
+      "Is this the minimum order? No. Confirm the minimum production quantity for the particular cross section and alloy when requesting a quotation."
+    ],
+    [
+      "بثق الألمنيوم",
+      "طلب مقاطع ألمنيوم خاصة وحساب الوزن الصافي للطلب",
+      "يمر الألمنيوم الساخن عبر قالب لإنتاج بروفيل ثابت المقطع على امتداد طوله. عادةً ما تتطلب الثقوب العرضية والشقوق الموضعية تشغيلاً إضافياً بعد البثق.",
+      "حدّد السبيكة وحالة المعالجة الحرارية وطول القضيب وسماكات الجدران وحجم الطلب. قد تؤدي الفروق الكبيرة بين السماكات إلى عدم توازن تدفق المعدن داخل القالب.",
+      "أرسل المقطع بصيغة DXF بالحجم الحقيقي. بيّن على رسم PDF الأسطح الظاهرة وأبعاد التزاوج والطلاء المطلوب وحدود الالتواء المسموح بها.",
+      "للمقاطع غير المتناظرة، راجع توزيع السماكات وإمكانية تعديل الشكل مع مصمّم القالب قبل تصنيعه لتقليل خطر الالتواء.",
+      "مثال توضيحي لطلب 100 قضيب بطول 3 أمتار لكل منها وكتلة 0.8 كغم لكل متر. يبلغ الوزن الصافي 240 كغم قبل إضافة فاقد القصّ.",
+      "هل هذا الرقم هو الحد الأدنى للطلب؟ لا. تأكّد من الحد الأدنى للإنتاج حسب المقطع والسبيكة عند طلب عرض السعر."
+    ]
+  ]
+}

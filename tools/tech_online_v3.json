@@ -1,0 +1,226 @@
+{
+  "fdm-printing": [
+    [
+      "پرینت سه‌بعدی FDM",
+      "استعلام قیمت آنلاین پرینت سه‌بعدی FDM برای یک قطعه و تولید تیراژی",
+      "نازل، رشته‌ی پلاستیک را ذوب می‌کند و لایه‌به‌لایه روی سطح می‌نشاند. برای بررسی جاگیری قاب یا ساخت ابزار نگهدارنده‌ی کارگاهی می‌توان ابتدا یک نمونه چاپ کرد و پس از آزمون، همان طرح را در تعداد بیشتر سفارش داد.",
+      "جهت نیرو و دمای کار را مشخص کنید. اتصال بین لایه‌ها معمولاً در برابر کشش ضعیف‌تر است. تعداد دیواره‌ها بر استحکام پوسته و درصد پرشدگی بر وزن و زمان چاپ اثر می‌گذارد.",
+      "فایل STL یا 3MF را با اندازه‌ی واقعی بارگذاری کنید. واحد، یک بعد مرجع و سطحی را که نباید جای تکیه‌گاه روی آن بماند بنویسید.",
+      "اگر پایه‌ی باریک قطعه در امتداد لایه‌ها می‌شکند، پیش از افزایش پرشدگی، جهت چاپ و امکان افزودن قوس به پای پایه را بررسی کنید.",
+      "مثال فرضی برای بست ۶۰ × ۲۵ × ۸ میلی‌متری با سوراخ ۵ میلی‌متری، ابتدا یک نمونه را با پیچ واقعی بیازمایید و سپس قیمت ۳۰ عدد را با همان تنظیمات بگیرید.",
+      "قیمت تیراژ را چطور مقایسه کنم؟ در فرم سفارش FDM فقط تعداد را تغییر دهید و مبلغ کل هر حالت را بر تعداد همان سفارش تقسیم کنید."
+    ],
+    [
+      "FDM 3D printing",
+      "Online FDM 3D printing quotes for prototypes and production batches",
+      "A heated nozzle deposits plastic filament in successive layers. For an enclosure or workshop fixture, print one sample to check fit and handling before ordering a batch from the same model.",
+      "Specify the direction of loading and operating temperature. A printed part is often weakest in tension across layer interfaces. Wall count affects shell strength, while infill changes weight and printing time.",
+      "Upload an STL or 3MF at actual size. Give the unit, one reference dimension and the face that must stay free of support marks.",
+      "If a narrow tab splits along a layer, review the print orientation and consider a fillet at its root before increasing infill.",
+      "Illustrative example. For a 60 × 25 × 8 mm clip with a 5 mm hole, test one print with the actual screw, then request a quote for 30 using the same settings.",
+      "How do I compare batch prices? Change only the quantity in the FDM order form and divide each total by the corresponding number of parts."
+    ],
+    [
+      "طباعة ثلاثية الأبعاد بتقنية FDM",
+      "احسب سعر طباعة FDM أونلاين لقطعة واحدة أو دفعات إنتاج",
+      "تذيب فوّهة ساخنة خيط البلاستيك وتضعه طبقة فوق أخرى. عند صنع غلاف جهاز أو أداة تثبيت للورشة يمكنك طباعة عيّنة أولاً للتأكّد من التركيب وسهولة الاستخدام قبل طلب الكمية من الملف نفسه.",
+      "حدّد اتجاه الحمل وحرارة التشغيل. عادةً تكون مقاومة الشدّ بين الطبقات أقلّ من مقاومتها داخل الطبقة. يؤثّر عدد الجدران في متانة القشرة ونسبة الحشو في الوزن ووقت الطباعة.",
+      "ارفع ملف STL أو 3MF بالحجم الحقيقي. اذكر وحدة القياس وبُعداً مرجعياً والوجه الذي ينبغي أن يخلو من آثار الدعامات.",
+      "إذا انكسر لسان تثبيت رفيع على امتداد الطبقات، راجع اتجاه الطباعة وإمكانية تدوير زاوية اتصال اللسان بالقطعة قبل زيادة الحشو.",
+      "مثال توضيحي لمشبك أبعاده 60 × 25 × 8 مم وفيه ثقب قطره 5 مم. جرّب عيّنة بالبرغي الفعلي ثم احسب سعر 30 قطعة بالإعدادات نفسها.",
+      "شلون أقارن سعر القطعة بالكميات؟ غيّر العدد فقط في استمارة FDM واقسم إجمالي كل طلب على عدد القطع فيه."
+    ]
+  ],
+  "resin-printing": [
+    [
+      "پرینت سه‌بعدی رزینی",
+      "سفارش چاپ رزینی SLA و DLP برای قطعات ریز و مدل‌های نمایشی",
+      "نور، رزین مایع را در مقطع هر لایه سخت می‌کند. قطعه پس از چاپ شسته می‌شود و بسته به نوع رزین به نوردهی تکمیلی نیاز دارد. برای نوشته‌های برجسته یا سطوح نمایشی، جهت قرارگیری مدل و محل تکیه‌گاه‌ها اهمیت زیادی دارد.",
+      "نوع کاربرد، نازک‌ترین دیواره و ریزترین جزئیات را مشخص کنید. کاهش ارتفاع لایه به نمایش شیب‌ها کمک می‌کند، اما دقت سوراخ‌های ریز به جهت چاپ و رفتار رزین هنگام سخت شدن هم وابسته است.",
+      "مدل بسته‌ی STL یا STEP را همراه با اندازه‌ی مرجع و تصویری از وجه نمایشی بفرستید. روی طرح قطعه‌ی توخالی، مسیر خروج رزین و محل مجاز سوراخ تخلیه را نشان دهید.",
+      "رزین محبوس ممکن است در پوسته ترک ایجاد کند. حفره‌های بسته را بازبینی کنید و برای هر فضای داخلی راه شست‌وشو و تخلیه در نظر بگیرید.",
+      "در یک مثال فرضی، برای نشان ۳۵ میلی‌متری با حروف برجسته به ارتفاع ۰٫۴ میلی‌متر، خوانایی متن را روی نمونه‌ی شسته و سخت‌شده ارزیابی کنید.",
+      "آیا رزین استاندارد برای زبانه‌ی فنری مناسب است؟ برای خم شدن مکرر، دامنه‌ی خمش را اعلام کنید تا رزین مهندسی و آزمون نمونه بررسی شود."
+    ],
+    [
+      "Resin 3D printing",
+      "SLA and DLP resin printing for miniature parts and display models",
+      "Light cures a cross-section of liquid resin in each layer. The part is washed after printing and may require further curing depending on the resin. Orientation and support positions matter especially on lettering and display surfaces.",
+      "Describe the application, thinnest wall and smallest detail. A lower layer height helps reproduce slopes, while small hole accuracy also depends on orientation and resin behaviour during curing.",
+      "Send a closed STL or STEP model with a reference dimension and an image marking the visible face. For a hollow part, indicate acceptable drain locations and how liquid can escape.",
+      "Trapped resin can crack a shell. Check enclosed cavities and provide a path to wash and drain each internal volume.",
+      "Illustrative example. For a 35 mm badge with lettering raised 0.4 mm, check legibility on a washed, fully cured sample before approving the run.",
+      "Will standard resin work for a spring tab? Specify how far and how often it bends so an engineering resin and sample test can be assessed."
+    ],
+    [
+      "الطباعة ثلاثية الأبعاد بالراتنج",
+      "طلب طباعة الراتنج SLA وDLP للقطع المصغّرة ونماذج العرض",
+      "يُصلّب الضوء مقطعاً من الراتنج السائل في كل طبقة. تُغسل القطعة بعد الطباعة وقد تحتاج إلى معالجة إضافية بالضوء حسب نوع الراتنج. يهمّ اتجاه النموذج وموضع الدعامات خصوصاً عند طباعة الكتابات البارزة والأسطح الظاهرة.",
+      "اشرح الاستخدام وحدّد أرقّ جدار وأصغر تفصيل. تقليل ارتفاع الطبقة يساعد على إظهار الميول، بينما تعتمد دقّة الثقوب الصغيرة أيضاً على اتجاه الطباعة وسلوك الراتنج عند التصلّب.",
+      "أرسل نموذج STL أو STEP مغلقاً مع بُعد مرجعي وصورة تبيّن الوجه الظاهر. للقطع المجوّفة حدّد المواقع المقبولة لثقوب التصريف ومسار خروج السائل.",
+      "قد يتسبّب احتباس الراتنج في تشقّق القشرة. راجع التجاويف المغلقة ووفّر لكل تجويف مساراً للغسل والتصريف.",
+      "مثال توضيحي لشارة بعرض 35 مم وحروف بارزة بارتفاع 0.4 مم. افحص وضوح الكتابة على عيّنة مغسولة ومكتملة التصلّب قبل اعتماد الدفعة.",
+      "هل يناسب الراتنج القياسي لسان تثبيت مرناً؟ اذكر مقدار الانثناء وعدد مرات تكراره لدراسة استخدام راتنج هندسي واختبار عيّنة."
+    ]
+  ],
+  "3-axis-cnc": [
+    [
+      "فرز CNC سه‌محور",
+      "سفارش فرز سه‌محور CNC برای صفحات آلومینیومی و قطعات پلیمری",
+      "ابزار چرخان در سه راستای عمود بر هم حرکت نسبی دارد و از قطعه‌ی خام براده برمی‌دارد. این روش برای ساخت جیب، شیار و الگوی سوراخ روی صفحه مناسب است. برای دسترسی به وجه کناری ممکن است لازم باشد قطعه دوباره بسته شود.",
+      "گرید آلومینیوم یا نوع دقیق پلیمر را مشخص کنید. عمق جیب و شعاع گوشه، قطر و طول آزاد ابزار را تعیین می‌کنند. ابزار بلند و باریک در براده‌برداری بیشتر خم می‌شود.",
+      "فایل STEP را با نقشه‌ی PDF اندازه‌گذاری‌شده بفرستید. سطح مبنا، موقعیت سوراخ‌ها، عمق رزوه و تلرانس محل‌های مونتاژ را مشخص کنید.",
+      "صفحه‌ی پلیمری نازک ممکن است پس از باز شدن گیره تاب بردارد. برای بررسی روش مهار، ضخامت نهایی و محدوده‌ی مجاز تختی پس از آزادسازی را اعلام کنید.",
+      "مثال فرضی برای صفحه‌ی ۱۲۰ × ۸۰ × ۱۲ میلی‌متری با جیب به عمق ۶ میلی‌متر، شعاع داخلی ۳ میلی‌متر امکان استفاده از ابزار بزرگ‌تری نسبت به شعاع ۱ میلی‌متر می‌دهد.",
+      "آیا گوشه‌ی داخلی کاملاً تیز می‌شود؟ فرز استوانه‌ای شعاع باقی می‌گذارد. اگر قطعه‌ی چهارگوش داخل جیب می‌نشیند، فضای آزاد گوشه را در نقشه مشخص کنید."
+    ],
+    [
+      "3-axis CNC milling",
+      "Three-axis CNC milling for aluminium plates and engineering plastics",
+      "A rotating cutter moves relative to the stock along three perpendicular axes. This suits pockets, slots and hole patterns on plates. Reaching a side face may require another setup.",
+      "State the aluminium grade or exact polymer. Pocket depth and inside corner radius constrain cutter diameter and reach. Long, slender tools deflect more under cutting loads.",
+      "Supply a STEP model and a dimensioned PDF. Mark the datum face, hole locations, thread depths and tolerances on mating features.",
+      "A thin plastic plate may warp when released from its clamps. Specify finished thickness and acceptable flatness in the free state so the shop can assess workholding.",
+      "Illustrative example. On a 120 × 80 × 12 mm plate with a 6 mm deep pocket, an internal radius of 3 mm permits a larger cutter than a 1 mm radius.",
+      "Can an inside corner be perfectly square? A cylindrical cutter leaves a radius. If a square component must fit the pocket, indicate where corner relief is acceptable."
+    ],
+    [
+      "تفريز CNC بثلاثة محاور",
+      "تفريز ألواح الألمنيوم وقطع البلاستيك الهندسي بثلاثة محاور CNC",
+      "تتحرّك أداة قطع دوّارة بالنسبة إلى الخام على ثلاثة محاور متعامدة. تناسب الطريقة تفريز الجيوب والمجاري وتنفيذ مجموعات الثقوب على الألواح. قد يتطلّب الوصول إلى وجه جانبي إعادة تثبيت القطعة.",
+      "حدّد درجة الألمنيوم أو نوع البوليمر بدقّة. يتحكّم عمق الجيب ونصف قطر الزاوية الداخلية بقطر الأداة وطول بروزها. تنحني الأداة الطويلة الرفيعة أكثر تحت حمل القطع.",
+      "أرسل نموذج STEP مع رسم PDF موضّح الأبعاد. عيّن السطح المرجعي ومواقع الثقوب وأعماق القلاووظ وسماحيات أسطح التركيب.",
+      "قد يلتوي اللوح البلاستيكي الرقيق بعد فكّه من الملزمة. اذكر السماكة النهائية وحدود الاستواء المقبولة بعد الفكّ لدراسة طريقة التثبيت.",
+      "مثال توضيحي للوح أبعاده 120 × 80 × 12 مم وجيب بعمق 6 مم. يسمح نصف قطر داخلي 3 مم بأداة أكبر مقارنة بنصف قطر 1 مم.",
+      "هل يمكن تفريز زاوية داخلية حادّة تماماً؟ تترك الأداة الأسطوانية استدارة. إذا كان الجيب يستقبل قطعة مربّعة، حدّد أين يُسمح بإضافة تفريغ عند الزوايا."
+    ]
+  ],
+  "4-axis-cnc": [
+    [
+      "فرز CNC چهارمحور",
+      "فرز چهارمحور قطعات مینیاتوری برنجی، آلومینیومی و پلیمری",
+      "محور گردان قطعه را نسبت به ابزار می‌چرخاند تا بتوان چند وجه یا چند موقعیت زاویه‌ای را با یک بار بستن ماشین‌کاری کرد. برای ساخت سوراخ‌های شعاعی، توقف در زاویه‌های مشخص اغلب کافی است. مسیرهای پیوسته روی محیط قطعه به بررسی جداگانه نیاز دارند.",
+      "قطر خام، طول آزاد و جنس دقیق را اعلام کنید. در قطعات ظریف، فضای گرفتن قطعه و فاصله‌ی ابزار از فک گیره گاهی بیشتر از ابعاد خود قطعه بر امکان ساخت اثر می‌گذارد.",
+      "همراه مدل STEP، نقشه‌ی PDF با نمای انتهایی بفرستید. محور مبنا، مبدأ زاویه، جهت شمارش، موقعیت طولی و عمق سوراخ‌ها را نشان دهید.",
+      "ابهام در جهت نگاه به قطعه ممکن است الگوی سوراخ‌ها را قرینه کند. سمت مشاهده را با پیکان و نخستین سوراخ را نسبت به یک شیار یا تختی مشخص کنید.",
+      "مثال فرضی برای بوش برنجی با قطر بیرونی ۱۲ و طول ۱۸ میلی‌متر، سه سوراخ شعاعی با فاصله‌ی زاویه‌ای ۱۲۰ درجه در فاصله‌ی ۵ میلی‌متری از پیشانی قرار دارند.",
+      "آیا هر قطعه‌ی گردی به چهار محور نیاز دارد؟ اگر همه‌ی سطوح حول یک محور متقارن باشند، بررسی تراش معمولاً اولویت دارد."
+    ],
+    [
+      "4-axis CNC milling",
+      "Four-axis milling for miniature brass, aluminium and polymer components",
+      "A rotary axis turns the workpiece to expose several faces or angular positions in one setup. Radial holes often need only indexed stops. Continuous contours around the part require a separate feasibility review.",
+      "Provide stock diameter, unsupported length and exact material. On small components, grip length and clearance between cutter and chuck jaws may govern feasibility more than overall size.",
+      "Include a STEP model and PDF end view. Mark the reference axis, angular zero, direction of rotation, axial position and hole depths.",
+      "An ambiguous viewing direction can mirror a hole pattern. Use an arrow to identify the viewing end and reference the first hole to a slot or flat.",
+      "Illustrative example. A brass sleeve with 12 mm outside diameter and 18 mm length has three radial holes spaced 120 degrees apart, 5 mm from one end face.",
+      "Does every round part need four axes? If all features are symmetric about one axis, assess turning first."
+    ],
+    [
+      "تفريز CNC بأربعة محاور",
+      "تفريز القطع المصغّرة من البراص والألمنيوم والبلاستيك بأربعة محاور",
+      "يدير المحور الرابع القطعة لتشغيل عدّة أوجه أو مواضع زاويّة من تثبيت واحد. تكفي غالباً وقفات عند زوايا محدّدة للثقوب الشعاعية. أمّا المسارات المتّصلة حول محيط القطعة فتحتاج إلى مراجعة مستقلة لإمكانية التنفيذ.",
+      "اذكر قطر الخام وطول الجزء غير المسنود والمادة بالتحديد. عند تصنيع القطع الدقيقة قد تتوقّف إمكانية التنفيذ على طول مسكة القطعة والخلوص بين الأداة وفكوك الظرف أكثر من الأبعاد الكلّية.",
+      "أرسل نموذج STEP ورسماً بصيغة PDF يبيّن المسقط من الطرف. عيّن محور المرجع وصفر الزوايا واتجاه قياسها والموقع الطولي وأعماق الثقوب.",
+      "قد ينعكس ترتيب الثقوب إذا لم يتّضح اتجاه النظر. حدّد بسهم الطرف الذي ننظر منه واربط موقع الثقب الأول بمجرى أو سطح مستوٍ.",
+      "مثال توضيحي لجلبة براص قطرها الخارجي 12 مم وطولها 18 مم. فيها ثلاثة ثقوب شعاعية تفصل بينها 120 درجة وتبعد 5 مم عن وجه الطرف.",
+      "هل تحتاج كل قطعة دائرية إلى أربعة محاور؟ إذا كانت التفاصيل متناظرة حول محور واحد فالأفضل دراسة الخراطة أولاً."
+    ]
+  ],
+  "laser-metal": [
+    [
+      "برش لیزر فلزات",
+      "استعلام قیمت برش لیزر ورق فلزی از روی نقشه‌ی DXF",
+      "پرتو متمرکز لیزر مسیر نقشه را روی ورق دنبال می‌کند و گاز کمکی مواد مذاب را از شیار بیرون می‌راند. این روش برای صفحه‌ی نصب، براکت و پنل مناسب است. هر مسیر بسته‌ی جداگانه معمولاً به یک نقطه‌ی شروع برش نیاز دارد.",
+      "جنس، گرید، ضخامت و کاربرد لبه را مشخص کنید. طول مسیر، تعداد شروع‌ها و سطح مصرفی ورق بر قیمت اثر دارند. اگر لبه قرار است جوش یا رنگ شود، نیاز به تمیزکاری را از ابتدا اعلام کنید.",
+      "فایل DXF را با مقیاس یک‌به‌یک و واحد میلی‌متر بارگذاری کنید. خطوط اندازه، کادر و توضیحات را از مسیر برش جدا کنید و تعداد هر قطعه را بنویسید.",
+      "خطوط روی هم ممکن است باعث عبور دوباره‌ی پرتو شوند. پیش از ارسال، خطوط تکراری را حذف و بسته بودن محیط بیرونی و سوراخ‌ها را کنترل کنید.",
+      "مثال فرضی برای پنل فولادی ۲۰۰ × ۱۰۰ میلی‌متری با ضخامت ۲ میلی‌متر و چهار سوراخ گرد مستقل، پنج مسیر بسته در فایل انتظار می‌رود.",
+      "آیا باید پهنای برش را از نقشه کم کنم؟ ابعاد نهایی را بفرستید و جبران پهنای برش را تنها در صورت هماهنگی قبلی اعمال کنید."
+    ],
+    [
+      "Metal laser cutting",
+      "Get a sheet metal laser cutting quote from a DXF drawing",
+      "A focused laser follows the drawing while assist gas clears molten material from the cut. Typical parts include mounting plates, brackets and panels. Each separate closed contour usually needs its own starting point.",
+      "Specify material, grade, thickness and edge requirements. Path length, starts and sheet consumption affect price. Mention any edge cleaning needed before welding or painting.",
+      "Upload a DXF at 1:1 in millimetres. Keep dimensions, borders and notes separate from cutting paths. State the number required for each part.",
+      "Overlapping lines can send the beam along the same path twice. Remove duplicates and check that outer boundaries and holes are closed before submission.",
+      "Illustrative example. A 200 × 100 mm steel panel, 2 mm thick, with four separate circular holes should contain five closed contours.",
+      "Should I compensate for kerf in my drawing? Supply finished dimensions. Apply an offset only if agreed with the cutting team to avoid compensating twice."
+    ],
+    [
+      "قص المعادن بالليزر",
+      "حساب سعر قص الصفائح المعدنية بالليزر من رسم DXF",
+      "يتبع شعاع الليزر المركّز مسار الرسم، ويدفع الغاز المساعد المعدن المنصهر خارج شقّ القطع. تناسب الطريقة ألواح التثبيت والحوامل ولوحات الأجهزة. يحتاج كل مسار مغلق مستقل عادةً إلى نقطة بداية خاصة به.",
+      "حدّد نوع المعدن ودرجته وسماكته والمطلوب من الحافة. يؤثّر طول المسار وعدد نقاط البدء ومساحة الصفيحة المستهلكة في السعر. اذكر متطلّبات تنظيف الحواف قبل اللحام أو الدهان.",
+      "ارفع ملف DXF بمقياس 1:1 وبالمليمتر. افصل الأبعاد وإطار الرسم والملاحظات عن مسارات القص، واكتب العدد المطلوب من كل قطعة.",
+      "قد تتسبّب الخطوط المتراكبة بمرور الشعاع على المسار مرتين. احذف التكرار وتحقّق من إغلاق المحيط الخارجي والثقوب قبل الإرسال.",
+      "مثال توضيحي للوح فولاذ أبعاده 200 × 100 مم وسماكته 2 مم وفيه أربعة ثقوب دائرية مستقلة. ينبغي أن يظهر في الملف خمسة مسارات مغلقة.",
+      "هل أعوّض عرض شقّ القص في الرسم؟ أرسل الأبعاد النهائية ولا تُزِح المسار إلا باتفاق مسبق مع فريق القص لتفادي التعويض مرتين."
+    ]
+  ],
+  "laser-nonmetal": [
+    [
+      "برش و حکاکی لیزر غیرفلزات",
+      "سفارش برش و حکاکی لیزر پلکسی، چوب و MDF با فایل برداری",
+      "در برش با لیزر CO₂ پرتو از ضخامت ماده عبور می‌کند، در حالی که حکاکی برای ایجاد نقش روی سطح است. برای ساخت تابلو یا جعبه‌ی مونتاژی می‌توان هر دو عملیات را در یک نقشه با مسیرهای مجزا تعریف کرد.",
+      "نوع دقیق ماده، ضخامت واقعی، رنگ و سمت نمایان را بنویسید. رفتار لبه و کیفیت حکاکی به ترکیب ماده و روکش آن وابسته است. پیش از سفارش پلاستیک ناشناس، مشخصات سازنده را ارائه کنید. PVC برای برش لیزری مناسب نیست.",
+      "فایل برداری DXF با مقیاس یک‌به‌یک و واحد میلی‌متر بفرستید. متن را به منحنی تبدیل کنید و لایه‌های برش، حک خطی و حک سطحی را جداگانه نام‌گذاری کنید.",
+      "شیار اتصال ممکن است پس از برش لق شود. پیش از تیراژ، جفت شدن قطعات را با کوپن آزمایشی از همان ورق بررسی کنید.",
+      "مثال فرضی برای ورق پلکسی با ضخامت واقعی ۳ میلی‌متر، سه شیار با عرض اسمی ۲٫۹، ۳ و ۳٫۱ میلی‌متر را روی نمونه مقایسه کنید.",
+      "آیا عکس لوگو برای برش کافی است؟ برای تعیین مرز برش به مسیر برداری بسته نیاز است. عکس می‌تواند مرجع ظاهری باشد."
+    ],
+    [
+      "Non-metal laser cutting and engraving",
+      "Order laser-cut and engraved acrylic, wood and MDF from vector artwork",
+      "A CO₂ laser cuts through the material or engraves its surface. Signs and interlocking boxes can combine both operations in one drawing using distinct paths.",
+      "Give the exact material, measured thickness, colour and visible face. Edge appearance and engraving contrast depend on composition and coatings. Provide manufacturer information for unfamiliar plastics. PVC is unsuitable for laser cutting.",
+      "Supply a vector DXF at 1:1 in millimetres. Convert text to outlines and label separate layers for cutting, line engraving and area engraving.",
+      "Slots may fit loosely after cutting. Before a batch, test mating parts on a small coupon cut from the same sheet.",
+      "Illustrative example. For acrylic measuring 3 mm thick, compare nominal slot widths of 2.9, 3 and 3.1 mm on a test strip to choose the fit.",
+      "Can I submit a photo of my logo for cutting? A photo helps as a visual reference. A closed vector outline defines the actual cut."
+    ],
+    [
+      "قص المواد غير المعدنية وحفرها بالليزر",
+      "طلب قص الأكريليك والخشب وألواح MDF وحفرها بالليزر من رسم متّجه",
+      "يخترق ليزر CO₂ سماكة المادة عند القص، أمّا الحفر فيرسم النقش على السطح. لصناعة لافتة أو علبة تتعشّق أجزاؤها، يمكن جمع العمليتين في رسم واحد بمسارات منفصلة.",
+      "اذكر المادة بالتحديد والسماكة المقاسة واللون والوجه الظاهر. يتأثّر شكل الحافة وتباين النقش بتركيبة المادة وطلائها. أرفق مواصفات المصنّع إذا كان البلاستيك غير معروف. مادة PVC غير مناسبة للقص بالليزر.",
+      "أرسل رسم DXF متّجهاً بمقياس 1:1 وبالمليمتر. حوّل الكتابة إلى منحنيات وسمِّ طبقات القص والحفر الخطّي والحفر السطحي بشكل منفصل.",
+      "قد يصبح شقّ التعشيق واسعاً بعد القص. اختبر التركيب على عيّنة صغيرة من اللوح نفسه قبل إنتاج الكمية.",
+      "مثال توضيحي للوح أكريليك سماكته الفعلية 3 مم. قارن على شريط تجريبي شقوقاً بعروض اسمية 2.9 و3 و3.1 مم لاختيار الأنسب للتركيب.",
+      "هل تكفي صورة الشعار للقص؟ تفيد الصورة كمرجع للشكل، ويتطلّب تحديد مسار القص حدوداً متّجهة مغلقة."
+    ]
+  ],
+  "bending": [
+    [
+      "خم‌کاری ورق فلزی",
+      "سفارش خم‌کاری ورق و برش لیزر براکت از روی نقشه‌ی باز و مدل سه‌بعدی",
+      "در پرس برک، سنبه ورق را روی دهانه‌ی قالب خم می‌کند. پس از برداشتن نیرو، ورق کمی برمی‌گردد. برای رسیدن به زاویه‌ی نهایی باید جنس ورق، ابزار و برگشت فنری را با هم بررسی کرد.",
+      "ضخامت، شعاع داخلی، زاویه‌ی نهایی و طول هر بال را مشخص کنید. کوتاهی بال ممکن است مانع تکیه‌ی درست ورق روی قالب شود. در قطعه‌ی چندخم، ترتیب عملیات هم بر دسترسی ابزار اثر دارد.",
+      "برای استعلام آنلاین، نقشه‌ی گسترده‌ی DXF را با واحد میلی‌متر ارسال کنید. جهت خم‌ها، ابعاد نهایی و مبنای اندازه‌گیری را در PDF یا مدل STEP نشان دهید.",
+      "سوراخ نزدیک خط خم ممکن است بیضی شود. فاصله‌ی لبه‌ی سوراخ تا ناحیه‌ی خم را کنترل کنید و در صورت محدودیت فضا، امکان سوراخ‌کاری پس از خم را بسنجید.",
+      "مثال فرضی برای نبشی ۹۰ درجه با ضخامت ۲ میلی‌متر و بال‌های بیرونی ۴۰ و ۶۰ میلی‌متر، طول گسترده را با کسر خم محاسبه کنید. جمع ساده‌ی بال‌ها کافی نیست.",
+      "اگر گسترده ندارم چه بفرستم؟ مدل سه‌بعدی را همراه با نقشه‌ی ابعاد نهایی بفرستید تا گسترده‌ی متناسب با ابزار بررسی شود."
+    ],
+    [
+      "Sheet metal bending",
+      "Press brake bending and laser cutting for brackets from flat drawings and 3D models",
+      "A press brake punch bends sheet over a die opening. The sheet springs back slightly when released. Achieving the specified angle requires accounting for material, tooling and springback together.",
+      "Specify thickness, inside radius, finished angle and flange lengths. A short flange may not rest securely on the die. Bend sequence also affects tool access on parts with multiple bends.",
+      "For online pricing, submit a flat DXF in millimetres. Show bend directions, finished dimensions and measurement references in a PDF or STEP model.",
+      "A hole near a bend can become oval. Check the distance from the hole edge to the bend zone and consider drilling after forming where space is limited.",
+      "Illustrative example. For a 90 degree bracket in 2 mm sheet with outside flange dimensions of 40 and 60 mm, subtract the bend deduction from their sum to determine blank length.",
+      "What if I have no flat drawing? Send the 3D model and finished dimensions for a tooling-specific flat pattern review."
+    ],
+    [
+      "ثني الصفائح المعدنية",
+      "طلب ثني الحوامل بالمكبس وقصّها بالليزر من الرسم المفرود والنموذج الثلاثي الأبعاد",
+      "يضغط سنّ المكبس الصفيحة فوق فتحة القالب لتشكيل الثنية. ترتدّ الصفيحة قليلاً عند رفع الضغط. للوصول إلى الزاوية النهائية نراعي المادة وأدوات الثني ومقدار الارتداد المرن معاً.",
+      "حدّد السماكة ونصف القطر الداخلي والزاوية النهائية وطول كل جناح. قد لا يستند الجناح القصير بثبات على القالب. في القطع متعدّدة الثنيات يؤثّر ترتيب العمليات أيضاً على وصول الأداة.",
+      "لحساب السعر أونلاين أرسل رسم الفرد بصيغة DXF وبالمليمتر. بيّن اتجاهات الثني والأبعاد النهائية ومراجع القياس في رسم PDF أو نموذج STEP.",
+      "قد يصبح الثقب القريب من الثنية بيضوياً. تحقّق من المسافة بين حافته ومنطقة الثني وادرس إمكانية الثقب بعد التشكيل إذا ضاقت المساحة.",
+      "مثال توضيحي لحامل بزاوية 90 درجة من صفيحة سماكتها 2 مم، وبُعدَي الجناحين الخارجيين 40 و60 مم. لحساب طول الفرد اطرح خصم الثني من مجموع البُعدين.",
+      "ما عندي رسم مفرود، شنو أرسل؟ أرسل النموذج الثلاثي الأبعاد والأبعاد النهائية لمراجعة رسم الفرد بما يناسب أدوات الثني."
+    ]
+  ]
+}

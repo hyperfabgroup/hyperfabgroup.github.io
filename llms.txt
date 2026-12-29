@@ -24,6 +24,11 @@ Key facts:
 - [خراطة بالكميات](https://hyperfabgroup.github.io/ar/cnc-turning/)
 - [قص الأنابيب بالليزر](https://hyperfabgroup.github.io/ar/tube-laser-cutting/)
 
+## Technical ordering guides
+
+- [Gear manufacturing and spur gear calculator](https://hyperfabgroup.github.io/en/gear-manufacturing/) ([Persian](https://hyperfabgroup.github.io/gear-manufacturing/), [Arabic](https://hyperfabgroup.github.io/ar/gear-manufacturing/)). Contact support for more than 100 gears.
+- [Process-specific drawing and order checklists](https://hyperfabgroup.github.io/en/guides/#technical) ([Persian](https://hyperfabgroup.github.io/guides/#technical), [Arabic](https://hyperfabgroup.github.io/ar/guides/#technical)).
+
 ## Overview pages (this site)
 
 - [HyperFab — home (Persian)](https://hyperfabgroup.github.io/): all services, real portfolio photos, videos, team, FAQ and contact details

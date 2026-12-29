@@ -1,0 +1,226 @@
+{
+  "gear-manufacturing": [
+    [
+      "ساخت چرخ‌دنده",
+      "سفارش ساخت چرخ‌دنده‌ی ساده و تعیین مدول و فاصله‌ی مراکز",
+      "برای انتخاب چرخ‌دنده‌ی ساده ابتدا چرخ مقابل و فاصله‌ی محورهای مجموعه را بررسی کنید. رابطه‌های هندسی چرخ‌دنده‌ی استاندارد در مرجع فنی KHK با عنوان Calculation of Gear Dimensions آمده‌اند.",
+      "مدول و زاویه‌ی فشار دو چرخ باید سازگار باشند. تعداد دندانه‌ها نسبت انتقال را تعیین می‌کند و پهنای دنده، جنس و سختی بر ظرفیت تحمل بار اثر دارند.",
+      "مدل STEP و نقشه‌ی PDF را با تعداد دندانه، مدول، زاویه‌ی فشار، ضریب جابه‌جایی پروفیل، تلرانس سوراخ و ابعاد جای خار بفرستید.",
+      "خروج از مرکز سوراخ نسبت به دندانه‌ها باعث تغییر لقی در هر دور می‌شود. محور مبنا و حد مجاز لنگی را روی نقشه مشخص کنید.",
+      "مثال فرضی برای دو چرخ ساده‌ی استاندارد بدون اصلاح پروفیل با مدول ۲ میلی‌متر و ۲۰ و ۴۰ دندانه، قطرهای گام ۴۰ و ۸۰ میلی‌متر و فاصله‌ی اسمی مراکز ۶۰ میلی‌متر است.",
+      "برای سفارش بیش از ۱۰۰ عدد چه کنم؟ نقشه، تیراژ و شرایط کار را برای بررسی تولید به پشتیبانی بفرستید."
+    ],
+    [
+      "Gear manufacturing",
+      "Ordering spur gears by module, tooth count and centre distance",
+      "Start with the mating gear and the available shaft spacing. For standard spur gear geometry, consult the KHK technical reference Calculation of Gear Dimensions before finalising the blank.",
+      "Specify matching modules and pressure angles. Tooth counts determine the ratio, while face width, material and hardness influence the load the teeth can carry.",
+      "Send a STEP model and a dimensioned PDF specifying tooth count, module, pressure angle, profile shift coefficient, bore tolerance and keyway dimensions.",
+      "An eccentric bore can make backlash vary as the gear rotates. Identify the reference axis and state the permitted radial runout on the drawing.",
+      "Illustrative example for two standard external spur gears with zero profile shift. At module 2 mm, gears with 20 and 40 teeth have pitch diameters of 40 and 80 mm, giving a nominal centre distance of 60 mm.",
+      "How do I order more than 100 gears? Contact support with the drawing, quantity and operating conditions for a production review."
+    ],
+    [
+      "تصنيع التروس",
+      "طلب تروس مستقيمة الأسنان وتحديد الموديول وعدد الأسنان والمسافة بين المحورين",
+      "ابدأ بمراجعة الترس المقابل والمسافة المتاحة بين المحورين. لحساب هندسة التروس القياسية راجع الفصل المعنون Calculation of Gear Dimensions في المرجع الفني لشركة KHK قبل تحديد أبعاد الخام.",
+      "يجب توافق الموديول وزاوية الضغط للترسين. يحدد عدد الأسنان نسبة النقل، بينما يؤثر عرض السن والمادة والصلادة في قدرة الأسنان على تحمل الحمل.",
+      "أرسل نموذج STEP ورسم PDF يوضح عدد الأسنان والموديول وزاوية الضغط ومعامل إزاحة المقطع وسماحية الثقب وأبعاد مجرى المفتاح.",
+      "يؤدي انحراف مركز الثقب عن مركز الأسنان إلى تغيّر الخلوص أثناء الدوران. حدّد المحور المرجعي وحد الانحراف الشعاعي المسموح به على الرسم.",
+      "مثال افتراضي لترسين خارجيين مستقيمين دون إزاحة للمقطع. عند موديول 2 مم وعدد أسنان 20 و40 يكون قطرا دائرتي الخطوة 40 و80 مم، فتبلغ المسافة الاسمية بين المحورين 60 مم.",
+      "كيف أطلب أكثر من 100 ترس؟ تواصل مع الدعم وأرسل الرسم والكمية وظروف التشغيل لدراسة طلب الإنتاج."
+    ]
+  ],
+  "welding": [
+    [
+      "جوشکاری",
+      "راهنمای سفارش جوشکاری TIG و MIG برای فریم و سازه‌ی فلزی",
+      "در جوشکاری TIG قوس با الکترود تنگستن برقرار می‌شود و امکان کنترل جداگانه‌ی فلز پرکننده وجود دارد. در MIG سیم پیوسته تغذیه می‌شود و برای درزهای بلند می‌تواند زمان اجرا را کاهش دهد.",
+      "گرید فلز، ضخامت هر عضو و وضعیت دسترسی به درز را مشخص کنید. این اطلاعات در انتخاب سیم، روش جوش و ترتیب مونتاژ اثر دارند.",
+      "مدل مونتاژی STEP را همراه نقشه‌ی PDF شامل نماد جوش، اندازه و طول درز، سطوح مبنا و ابعاد نهایی پس از جوشکاری بفرستید.",
+      "انقباض نامتقارن می‌تواند فریم را تاب دهد. خال‌جوش اولیه، کنترل قطرها و توالی متعادل اجرای درزها به کاهش تغییر شکل کمک می‌کنند.",
+      "در یک مثال فرضی، فریم مستطیلی ۶۰۰ در ۸۰۰ میلی‌متر دو قطر اسمی ۱۰۰۰ میلی‌متری دارد. پس از سرد شدن، هر دو قطر و طول ضلع‌ها را با نقشه مقایسه کنید.",
+      "آیا اندازه‌گیری قطرها کافی است؟ خیر، اگر تختی سطح نصب مهم است، حد مجاز تختی و روش بازرسی را هم مشخص کنید."
+    ],
+    [
+      "Welding",
+      "Ordering TIG and MIG welding for metal frames and assemblies",
+      "TIG uses a tungsten electrode to establish the arc and lets the welder control filler addition separately. MIG feeds wire continuously and can reduce production time on long seams.",
+      "Give the grade and thickness of each member and indicate access restrictions around joints. These affect filler selection, process choice and assembly sequence.",
+      "Provide a STEP assembly and a PDF showing weld symbols, weld sizes, seam lengths, datum surfaces and required dimensions after welding.",
+      "Uneven contraction can pull a frame out of square. Tack welding, diagonal checks and a balanced sequence of welds help control distortion.",
+      "For illustration, a rectangular frame measuring 600 by 800 mm has two nominal diagonals of 1,000 mm. Compare both diagonals and all side lengths with the drawing after cooling.",
+      "Are matching diagonals enough? No. When the mounting face must sit flat, specify its flatness limit and agree on the inspection method as well."
+    ],
+    [
+      "اللحام",
+      "طلب لحام TIG وMIG للهياكل والتجميعات المعدنية",
+      "في لحام TIG يتكوّن القوس بقطب تنغستن ويمكن التحكم بإضافة معدن الحشو بصورة منفصلة. أما في لحام MIG فتستمر تغذية السلك، ما قد يختصر وقت تنفيذ الدرزات الطويلة.",
+      "حدّد درجة المعدن وسماكة كل جزء والمساحة المتاحة للوصول إلى الوصلات. تؤثر هذه المعلومات في اختيار سلك الحشو وطريقة اللحام وتسلسل التجميع.",
+      "أرسل نموذج التجميع بصيغة STEP مع رسم PDF يبيّن رموز اللحام ومقاسات الدرزات وأطوالها والأسطح المرجعية والأبعاد المطلوبة بعد اللحام.",
+      "قد يؤدي الانكماش غير المتوازن إلى تشوه الهيكل. تساعد نقاط اللحام الأولية وفحص القطرين وتوزيع الدرزات بتسلسل متوازن على تقليل التشوّه.",
+      "كمثال توضيحي، لإطار مستطيل أبعاده 600 في 800 مم قطران طول كل منهما نظريًا 1000 مم. بعد التبريد قارن القطرين وأطوال الأضلاع بالرسم.",
+      "هل يكفي تساوي القطرين؟ لا، إذا كان استواء سطح التثبيت مهمًا فحدّد حد الاستواء المسموح به واتفق على طريقة الفحص أيضًا."
+    ]
+  ],
+  "plating-anodizing": [
+    [
+      "آبکاری و آنودایز",
+      "سفارش آبکاری برنج و آنودایز آلومینیوم با کنترل ابعاد نهایی",
+      "برای انتخاب پوشش ابتدا کارکرد سطح را مشخص کنید. آبکاری نقره برای تماس الکتریکی روی برنج کاربرد دارد. آنودایز روی آلومینیوم لایه‌ی اکسیدی عایق می‌سازد و می‌تواند مقاومت سطح در برابر خوردگی را بهبود دهد.",
+      "آلیاژ پایه، محیط کار، ضخامت پوشش و نیاز به اتصال الکتریکی را بنویسید. محل اتصال زمین ممکن است هنگام آنودایز به پوشش محافظ موقت نیاز داشته باشد.",
+      "روی نقشه‌ی PDF نواحی بدون پوشش، محل مجاز تماس گیره و ابعاد نهایی پس از پوشش را علامت بزنید. برای قطعه‌ی پیچیده مدل STEP هم بفرستید.",
+      "رسوب فلز در سوراخ دقیق لقی را کم می‌کند. پیش از ماشین‌کاری درباره‌ی جبران ضخامت یا محافظت از سوراخ تصمیم بگیرید.",
+      "در مثالی فرضی اگر روی هر طرف یک شفت ۱۰ میلی‌متری به‌طور یکنواخت ۵ میکرومتر نقره بنشیند، قطر آن به ۱۰٫۰۱۰ میلی‌متر می‌رسد.",
+      "آیا همین محاسبه برای آنودایز درست است؟ خیر، بخشی از لایه درون فلز پایه شکل می‌گیرد و رشد بیرونی به فرایند وابسته است."
+    ],
+    [
+      "Plating and anodizing",
+      "Ordering brass plating and aluminium anodizing to finished dimensions",
+      "Choose a finish by the function of each surface. Silver plating is used on brass electrical contacts. Aluminium anodizing forms an insulating oxide layer that can improve corrosion resistance.",
+      "Specify the base alloy, service environment, coating thickness and electrical continuity requirements. A grounding point may need masking during anodizing.",
+      "Mark uncoated areas, permitted rack contact locations and final dimensions after finishing on a PDF drawing. Include a STEP model for complex geometry.",
+      "Metal deposited inside a close-fitting bore reduces clearance. Decide whether to mask the bore or compensate for deposit thickness before machining starts.",
+      "For illustration, a uniform silver deposit of 5 micrometres on each side of a 10 mm shaft increases its diameter to 10.010 mm.",
+      "Can I use that calculation for anodizing? No. Part of the oxide layer develops within the original metal. Outward growth depends on the anodizing process and must be confirmed for critical fits."
+    ],
+    [
+      "الطلاء الكهربائي والأنودة",
+      "طلب طلاء النحاس الأصفر وأنودة الألمنيوم مع ضبط الأبعاد النهائية",
+      "اختر المعالجة حسب وظيفة كل سطح. يُستخدم الطلاء بالفضة لنقاط التلامس الكهربائية المصنوعة من النحاس الأصفر. وتكوّن أنودة الألمنيوم طبقة أكسيد عازلة قد تحسّن مقاومة التآكل.",
+      "حدّد نوع السبيكة الأساسية وبيئة التشغيل وسماكة الطبقة ومتطلبات التوصيل الكهربائي. قد تحتاج نقطة التأريض إلى تغطية مؤقتة لحمايتها أثناء الأنودة.",
+      "وضّح على رسم PDF المناطق التي يجب إبقاؤها دون طلاء والمواضع المسموح بتثبيت القطعة منها والأبعاد بعد التشطيب. أرفق نموذج STEP للأشكال المعقدة.",
+      "يقلل ترسيب المعدن داخل ثقب دقيق من الخلوص. قبل التشغيل اتفق على حماية الثقب أو تعويض سماكة الطلاء في أبعاده.",
+      "في مثال افتراضي، يزداد قطر عمود من 10 مم إلى 10.010 مم عند ترسيب الفضة بانتظام بسماكة 5 ميكرومترات على كل جانب.",
+      "هل ينطبق الحساب نفسه على الأنودة؟ لا، يتكوّن جزء من الأكسيد داخل المعدن ويعتمد مقدار النمو الخارجي على عملية الأنودة."
+    ]
+  ],
+  "powder-coating": [
+    [
+      "رنگ پودری",
+      "سفارش رنگ پودری کوره‌ای با کد رنگ، بافت و ضخامت مشخص",
+      "در رنگ پودری الکترواستاتیک، ذرات باردار به سطح قطعه می‌نشینند و در کوره لایه‌ای پیوسته می‌سازند. برای فضای باز مقاومت در برابر نور خورشید را بررسی کنید و درباره‌ی پودر پلی‌استر مناسب فضای بیرونی بپرسید.",
+      "کد RAL تنها رنگ را مشخص می‌کند. میزان براقیت، بافت، ضخامت خشک و شرایط محیطی را هم بنویسید تا مقایسه‌ی نمونه‌ها معنی‌دار باشد.",
+      "روی نقشه‌ی PDF سطوح نمایان، محل آویز، رزوه‌ها و نقاط اتصال زمین را مشخص کنید. اگر تطابق ظاهری مهم است یک نمونه‌ی رنگ تاییدشده معرفی کنید.",
+      "چربی باقیمانده و آماده‌سازی نامناسب می‌توانند باعث جدا شدن پوشش شوند. روش پاک‌سازی باید با جنس فلز سازگار باشد و پخت مطابق برگه‌ی فنی پودر انجام شود.",
+      "مثال فرضی برای ۳۰ صفحه‌ی ۲۰۰ در ۳۰۰ میلی‌متری، مساحت دو روی قطعات بدون لبه‌ها و سوراخ‌ها ۳٫۶ مترمربع است.",
+      "آیا قیمت فقط به مساحت بستگی دارد؟ خیر، تعداد قطعات، تغییر رنگ و زمان پوشاندن نواحی حساس هم موثرند."
+    ],
+    [
+      "Powder coating",
+      "Ordering powder coating by colour code, texture and film thickness",
+      "Electrostatic spraying deposits charged powder on the workpiece. Oven curing converts it into a continuous film. For outdoor use, check resistance to sunlight and ask about exterior-grade polyester powder.",
+      "A RAL code identifies the colour. Specify gloss, texture, dry film thickness and exposure conditions separately so samples can be compared consistently.",
+      "Mark visible faces, hanging points, threads and grounding contacts on a PDF drawing. Provide an approved physical colour sample if appearance is critical.",
+      "Residual grease or unsuitable pretreatment can cause peeling. Match the cleaning process to the base metal and follow the powder supplier’s curing schedule for the part temperature.",
+      "Illustrative example for 30 rectangular panels measuring 200 by 300 mm each. Both faces together total 3.6 square metres, ignoring edges and holes.",
+      "Does surface area alone determine the price? No. Piece count, colour changes and time spent masking sensitive areas also affect cost."
+    ],
+    [
+      "دهان البودرة",
+      "طلب دهان البودرة الحراري حسب رمز اللون والملمس وسماكة الطبقة",
+      "في الرش الكهروستاتيكي تلتصق جزيئات البودرة المشحونة بسطح القطعة ثم تتماسك في الفرن لتشكّل طبقة متصلة. للاستخدام الخارجي تحقّق من مقاومة الشمس واسأل عن بودرة بوليستر مخصصة للخارج.",
+      "يحدّد رمز RAL اللون فقط. بيّن أيضًا درجة اللمعان وملمس السطح وسماكة الطبقة الجافة وظروف الاستخدام حتى يمكن مقارنة العينات بدقة.",
+      "حدّد على رسم PDF الأسطح الظاهرة ونقاط التعليق والسنون اللولبية ومواضع التأريض. إذا كان تطابق المظهر ضروريًا فأرفق عينة لون فعلية معتمدة.",
+      "قد تسبب الشحوم المتبقية أو المعالجة الأولية غير المناسبة تقشّر الدهان. يجب اختيار تنظيف يناسب المعدن وضبط حرارة القطعة ومدة المعالجة حسب نشرة البودرة الفنية.",
+      "مثال افتراضي لثلاثين صفيحة أبعاد كل منها 200 في 300 مم. مجموع مساحة الوجهين لجميع الصفائح 3.6 متر مربع بإهمال الحواف والثقوب.",
+      "هل يتحدد السعر بالمساحة وحدها؟ لا، يؤثر أيضًا عدد القطع وتغيير اللون ووقت تغطية المناطق الحساسة."
+    ]
+  ],
+  "tekeyab": [
+    [
+      "تکه‌یاب",
+      "درخواست خرید تکه‌ی ورق و میلگرد صنعتی با ابعاد دلخواه",
+      "وقتی برای ساخت نمونه فقط بخشی از یک ورق یا شاخه لازم دارید، مشخصات همان تکه را در فرم تکه‌یاب وارد کنید. شکل مقطع و ابعاد خام مبنای بررسی موجودی و برآورد هزینه‌ی برش هستند.",
+      "گرید و وضعیت عملیات حرارتی را بنویسید. اگر جایگزینی آلیاژ مجاز است، گزینه‌های قابل قبول را نام ببرید تا قیمت‌ها برای یک کاربرد مشخص مقایسه شوند.",
+      "برای ورق، ضخامت و ابعاد مستطیل را وارد کنید. برای لوله، قطر بیرونی و ضخامت دیواره و طول لازم است. نقشه‌ی PDF می‌تواند جهت نورد یا سطح حساس را نشان دهد.",
+      "خام هم‌اندازه‌ی قطعه‌ی نهایی ممکن است پس از کف‌تراشی کوچک شود. اضافه‌بار هر سمت را پیش از سفارش با ماشین‌کار هماهنگ کنید.",
+      "مثال فرضی برای طول نهایی ۱۰۰ میلی‌متر و اضافه‌بار ۲ میلی‌متر در هر سر، حداقل طول قابل استفاده‌ی خام ۱۰۴ میلی‌متر است.",
+      "آیا تکه‌ی برش‌خورده آماده‌ی مونتاژ است؟ برش اولیه ممکن است به ماشین‌کاری تکمیلی برای رسیدن به تلرانس نهایی نیاز داشته باشد."
+    ],
+    [
+      "Tekeyab",
+      "Requesting cut-to-size industrial sheet, plate and bar stock",
+      "When a prototype needs only part of a sheet or bar, describe the individual blank in the Tekeyab form. The section shape and stock dimensions help determine availability and cutting cost.",
+      "Give the material grade and heat treatment condition. If substitutions are acceptable, list the permitted alternatives so different offers can be compared for the same use.",
+      "Specify thickness, width and length for plate. For tube, give outside diameter, wall thickness and length. A PDF sketch can identify rolling direction or a surface that needs protection.",
+      "Stock ordered at finished size can end up undersized after facing. Agree on machining allowances with the machinist before requesting the cut.",
+      "For illustration, a finished length of 100 mm with a 2 mm allowance at each end requires at least 104 mm of usable stock.",
+      "Is a cut blank ready for assembly? Rough cutting may still require finish machining to achieve the specified dimensional tolerances."
+    ],
+    [
+      "خدمة تکه‌یاب للمواد الخام",
+      "طلب قطع من الصفائح والقضبان الصناعية بالمقاسات المطلوبة",
+      "إذا احتاج النموذج الأولي إلى جزء فقط من صفيحة أو قضيب، سجّل مواصفات القطعة الخام في استمارة تکه‌یاب. يساعد شكل المقطع وأبعاد الخام في التحقق من التوفر وتقدير كلفة القص.",
+      "اذكر درجة المادة وحالتها الحرارية. إذا جاز استخدام سبيكة بديلة فحدّد البدائل المقبولة حتى تتمكن من مقارنة العروض للاستخدام نفسه.",
+      "للصفائح اذكر السماكة والعرض والطول. للأنابيب حدّد القطر الخارجي وسماكة الجدار والطول. يمكن إرفاق رسم PDF لتوضيح اتجاه الدرفلة أو سطح يحتاج إلى حماية.",
+      "قد تصبح القطعة أصغر من المطلوب بعد تسوية الأطراف إذا طلبت الخام بالمقاس النهائي. اتفق مع المشغّل على مقدار الزيادة في كل جهة قبل القص.",
+      "مثال افتراضي لطول نهائي 100 مم مع زيادة 2 مم عند كل طرف. يلزم طول خام قابل للاستخدام لا يقل عن 104 مم.",
+      "هل تصبح القطعة جاهزة للتجميع بعد القص؟ قد تحتاج بعد القص الأولي إلى تشغيل نهائي للوصول إلى السماحيات المطلوبة."
+    ]
+  ],
+  "price-estimator": [
+    [
+      "تخمین‌گر قیمت",
+      "استعلام آنلاین قیمت پرینت سه‌بعدی FDM برای نمونه و تیراژ",
+      "برای مقایسه‌ی هزینه‌ی نمونه و تولید، فایل قطعه را در فرم سفارش بارگذاری کنید. ابتدا قیمت یک عدد و سپس قیمت کل تیراژ را با همان جنس و تنظیمات بررسی کنید.",
+      "مقدار مواد و زمان چاپ به هندسه، ارتفاع لایه و تراکم پرکننده وابسته‌اند. اگر چند گزینه را هم‌زمان تغییر دهید، تشخیص علت اختلاف قیمت دشوار می‌شود.",
+      "برای پرینت، فایل STL یا 3MF و برای برش ورق، فایل DXF دوبعدی آماده کنید. پیش از ثبت سفارش ابعاد نمایش‌داده‌شده را با اندازه‌ی مورد انتظار مقایسه کنید.",
+      "در فایل STL واحد طول به‌صورت استاندارد ذخیره نمی‌شود. اشتباه میان اینچ و میلی‌متر ممکن است ابعاد را ۲۵٫۴ برابر تغییر دهد. یک طول معلوم را کنترل کنید.",
+      "در مثالی کاملاً فرضی، اگر قیمت کل ۲۰ قطعه ۶ میلیون تومان باشد، میانگین هر قطعه ۳۰۰ هزار تومان است.",
+      "آیا این مثال نرخ واقعی است؟ خیر، برای دریافت برآورد طرح خودتان فایل و تعداد را در سامانه وارد کنید."
+    ],
+    [
+      "Online price estimator",
+      "Getting an online FDM quote for a prototype and a production run",
+      "Upload the part file in the order form. Check the price for one piece, then change the quantity to the full batch while keeping the material and settings fixed.",
+      "Geometry, layer height and infill influence material use and printing time. Changing several options together makes it difficult to tell which one caused the difference in price.",
+      "Prepare STL or 3MF for printing and a two-dimensional DXF for sheet cutting. Check the displayed dimensions against your drawing before submitting the order.",
+      "STL does not define a standard length unit. Confusing inches and millimetres can change the model scale by a factor of 25.4. Verify one known dimension before proceeding.",
+      "Purely illustrative calculation. If 20 pieces cost 6,000,000 tomans in total, the average is 300,000 tomans per piece.",
+      "Is that an actual rate? No. Enter your own file and quantity to obtain an estimate for your design."
+    ],
+    [
+      "حاسبة السعر عبر الإنترنت",
+      "معرفة سعر طباعة FDM لقطعة واحدة ودفعات الإنتاج عبر الإنترنت",
+      "ارفع ملف القطعة في استمارة الطلب. لمعرفة فرق الكلفة بين العينة والإنتاج، تحقّق أولًا من سعر قطعة واحدة ثم أدخل الكمية الكاملة مع تثبيت المادة والإعدادات.",
+      "يؤثر شكل القطعة وارتفاع الطبقة ونسبة الحشو في استهلاك المادة وزمن الطباعة. إذا غيّرت عدة خيارات معًا يصعب تحديد سبب اختلاف السعر.",
+      "جهّز ملف STL أو 3MF للطباعة، وملف DXF ثنائي الأبعاد لقص الصفائح. قارن الأبعاد المعروضة بأبعاد الرسم قبل إرسال الطلب.",
+      "لا تحدد صيغة STL وحدة طول قياسية. قد يؤدي الخلط بين البوصة والمليمتر إلى اختلاف المقياس بمعامل 25.4، لذا تحقّق من بُعد معروف قبل المتابعة.",
+      "مثال حسابي افتراضي فقط. إذا بلغت كلفة 20 قطعة ستة ملايين تومان إيراني، يكون متوسط سعر القطعة 300 ألف تومان.",
+      "هل هذا سعر فعلي؟ لا، ارفع ملف التصميم وأدخل العدد المطلوب للحصول على تقدير خاص بقطعتك."
+    ]
+  ],
+  "cnc-machining": [
+    [
+      "ماشین‌کاری CNC",
+      "سفارش فرز CNC سه‌محور و چهارمحور قطعات آلومینیومی و پلیمری",
+      "برای صفحه‌ی نصب با سوراخ‌های موازی و حفره‌های قابل دسترس از بالا، فرز سه‌محور را بررسی کنید. در قطعات کوچک با سوراخ‌های شعاعی، محور چهارم می‌تواند قطعه را میان موقعیت‌های زاویه‌ای بچرخاند.",
+      "گرید آلومینیوم یا نوع دقیق پلیمر، تعداد و ابعاد خام را مشخص کنید. برای دیواره‌های نازک، نیروی بستن و حرارت بر دقت قطعه پس از آزاد شدن اثر دارند.",
+      "همراه مدل STEP یک نقشه‌ی PDF با سطوح مبنا، تلرانس موقعیت سوراخ‌ها، عمق رزوه و زبری سطوح عملکردی بفرستید.",
+      "فرز انگشتی گرد در گوشه‌ی داخلی شعاع باقی می‌گذارد. برای جا رفتن قطعه‌ی مقابل، شعاع مجاز یا شیار آزادکننده‌ی گوشه را پیش از ساخت تعیین کنید.",
+      "مثال فرضی برای شش سوراخ شعاعی هم‌فاصله روی بوش، زاویه‌ی تقسیم ۶۰ درجه است. قطر سوراخ‌ها را مثلاً ۳ میلی‌متر روی نقشه درج کنید.",
+      "آیا هر سوراخ جانبی به محور چهارم نیاز دارد؟ خیر، گاهی بستن دوباره‌ی قطعه در فرز سه‌محور کافی است."
+    ],
+    [
+      "CNC machining",
+      "Ordering three-axis and four-axis CNC milling for aluminium and plastics",
+      "Consider three-axis milling for a mounting plate with parallel holes and pockets accessible from above. For miniature parts with radial holes, a fourth axis can rotate the workpiece between angular positions.",
+      "Specify the aluminium grade or exact polymer, quantity and blank dimensions. Clamping force and heat can affect the accuracy of thin walls once the workpiece is released.",
+      "Include a STEP model and a PDF showing datums, hole position tolerances, thread depths and roughness requirements for functional surfaces.",
+      "A round end mill leaves a radius in internal corners. Define the largest acceptable radius or provide corner relief to clear the mating part before production.",
+      "Illustrative example for a bushing with six equally spaced radial holes. The indexing angle is 60 degrees. Specify the hole diameter separately, for example 3 mm.",
+      "Does every side hole require a fourth axis? No. Repositioning the part on a three-axis mill can be sufficient for simple features."
+    ],
+    [
+      "التشغيل باستخدام CNC",
+      "طلب تفريز الألمنيوم والبلاستيك بثلاثة أو أربعة محاور CNC",
+      "يناسب التفريز بثلاثة محاور قاعدة تثبيت بثقوب متوازية وجيوب يمكن الوصول إليها من الأعلى. في القطع الصغيرة ذات الثقوب الشعاعية يسمح المحور الرابع بتدوير القطعة بين زوايا محددة.",
+      "اذكر درجة الألمنيوم أو نوع البوليمر بدقة والعدد وأبعاد الخام. قد تؤثر قوة التثبيت والحرارة في دقة الجدران الرقيقة بعد تحرير القطعة من المثبّت.",
+      "أرفق نموذج STEP ورسم PDF يوضّح الأسطح المرجعية وسماحيات مواضع الثقوب وأعماق السنون اللولبية وخشونة الأسطح الوظيفية المطلوبة.",
+      "تترك أداة التفريز الدائرية نصف قطر في الأركان الداخلية. حدّد أكبر نصف قطر مقبول أو أضف تفريغًا في الزاوية يسمح بتركيب القطعة المقابلة.",
+      "مثال افتراضي لجلبة فيها ستة ثقوب شعاعية متساوية التباعد. تكون زاوية التقسيم 60 درجة، ويُكتب قطر الثقوب بصورة مستقلة على الرسم، مثلًا 3 مم.",
+      "هل يحتاج كل ثقب جانبي إلى محور رابع؟ لا، قد تكفي إعادة تثبيت القطعة على ماكينة بثلاثة محاور للتفاصيل البسيطة."
+    ]
+  ]
+}
