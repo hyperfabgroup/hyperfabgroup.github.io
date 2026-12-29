@@ -34,6 +34,7 @@ from stock import MEDIA, PAGE_TOPICS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 import markets_v1 as market
+import arabic_v2 as arabic
 TODAY = date.today().isoformat()
 ORG_ID = MAIN + '/#organization'
 # شماره‌ها در پیوند tel: به قالب E.164 و بدون جداکننده
@@ -252,6 +253,7 @@ def head(c, page, depth):
 <meta property="og:site_name" content="{e(c['brand_name'])}">
 <meta property="og:locale" content="{c['og_locale']}">
 <meta property="og:locale:alternate" content="{alt_locale}">
+<meta property="og:locale:alternate" content="ar_IQ">
 <meta property="og:title" content="{e(page['title'])}">
 <meta property="og:description" content="{e(page['desc'])}">
 <meta property="og:url" content="{url}">
@@ -278,8 +280,11 @@ def nav_items(c):
     """منوی اصلی: (کلید، برچسب، مسیر نسبت به ریشه‌ی زبان، زیرمنو[(کلید، برچسب، مسیر)])"""
     L = NAV_LABELS[c['lang']]
     online = [(None, L['all_services'], 'services/')] + [(None, s['title'], 'services/#' + s['key']) for s in c['services']]
+    i = int(c['lang']=='en')
+    online[1:1] = [(slug,market.titles[i][j],slug+'/') for j,slug in enumerate(market.slugs[:3])]
     industrial = [(None, L['all_industrial'], 'industrial/')] + [
         (k, c[k]['hero']['crumb'], c['page_' + k]['path'][len(c['home_path']):]) for k in INDUSTRIAL_KEYS]
+    industrial[1:] = sorted(industrial[1:],key=lambda entry: {'cnc-turning/':0,'tube-laser-cutting/':1}.get(entry[2],2))
     tools = [('estimator', c['est_name'], 'price-estimator/'), ('tekeyab', c['tek_name'], 'tekeyab/')]
     items = [('home', L['home'], '', []), ('services', L['services'], 'services/', online),
              ('industrial', L['industrial'], 'industrial/', industrial), ('tools', L['tools'], 'price-estimator/', tools),
@@ -314,7 +319,6 @@ def header(c, page, depth):
                 f'<button class="hf-sub-toggle" type="button" aria-expanded="false" aria-label="{e(L["toggle_open"])}" '
                 f'data-open="{e(L["toggle_open"])}" data-close="{e(L["toggle_close"])}"></button>'
                 f'<ul class="sub-menu">{sub}</ul></li>')
-    alt_href = rel(depth, page['alt_rel']) or './'
     return f'''<body>
 <a class="skip-link" href="#main">{e(c['skip'])}</a>
 <header class="site-header">
@@ -324,12 +328,18 @@ def header(c, page, depth):
 		<nav class="main-nav" id="hfNav" aria-label="{e(c['menu_main'])}"><ul>{nav}</ul></nav>
 		<div class="head-actions">
 			<a class="order-btn" href="{MAIN}/order/">{icon('box', 17)} {e(c['order_short'])}</a>
-			<a style="font-weight:700;color:white" href="{rel(depth,'ar/')}" lang="ar">العربية</a>
-			<a class="icon-btn lang-btn" href="{alt_href}" hreflang="{c['alt_lang']}" lang="{c['alt_lang']}" aria-label="{e(c['alt_lang_name'])}" title="{e(c['alt_lang_name'])}">{c['alt_lang_code']}</a>
+			{market.switch(int(c['lang']=='en'),page['path'][len(c['home_path']):],depth)}
 		</div>
 	</div>
 </header>
 <div class="origin-bar"><div class="wrap">{c['origin_bar']}</div></div>
+<div class="origin-bar project-support"><div class="wrap">
+<span>{'پشتیبانی سفارش‌های عراق' if c['lang']=='fa' else 'Iraq order support'}</span>
+<a href="https://t.me/HyperfabAdmin" dir="ltr">Telegram @HyperfabAdmin</a>
+<a href="https://wa.me/989962233898" dir="ltr">WhatsApp +98 996 223 3898</a>
+<a href="mailto:info@hyperfab.ir" dir="ltr">info@hyperfab.ir</a>
+<span>{'ثبت‌نام با کد ایمیل امکان‌پذیر است. ارسال و پرداخت سفارش‌های عراق را با پشتیبانی هماهنگ کنید.' if c['lang']=='fa' else 'Register by email code. Confirm shipping and payment for Iraq with support.'}</span>
+</div></div>
 <main id="main">
 '''
 
@@ -735,9 +745,6 @@ def page_home(c):
     i = int(c['lang']=='en')
     h = dict(h, h1=market.titles[i][0], lead=['قیمت را آنلاین ببینید و همان‌جا سفارش دهید.','Get an online quote and place your order.'][i],
              p=market.copy[i][0], btn1=['قیمت و سفارش آنلاین FDM','Quote and order FDM'][i])
-    svc_base = rel(depth, c['home_rel'] + 'services/')
-    sep = '، ' if c['lang'] == 'fa' else ', '
-    tag_svcs = sep.join(f'<a href="{svc_base}#{s["key"]}">{e(s["title"])}</a>' for s in c['services'])
     body = f'''<section class="hero" id="home">
 	<div class="wrap">
 		<div class="hero-card">
@@ -754,7 +761,7 @@ def page_home(c):
 	</div>
 </section>
 
-<div class="wrap"><div class="taglist" style="display:flex;flex-wrap:wrap;gap:16px;padding:20px 0;font-weight:700">{market.menu(i,0).replace('class="jobs"', 'style="display:contents"').replace('<a href', '<a style="color:#912233" href')}</div></div>
+<div class="wrap">{market.menu(i,0)}</div>
 <section class="block" id="summary">
 	<div class="wrap">
 		<div class="hf-panel about-panel summary-panel">
@@ -1716,24 +1723,37 @@ def build_lang(c):
         check_lengths(p)
         write(p['file'], head(c, p, depth) + header(c, p, depth) + body + footer(c, depth))
         pages.append(p)
+    i = int(c['lang']=='en')
+    for j,slug in enumerate(market.slugs[:3]):
+        title = market.titles[i][j]
+        desc = market.copy[i][j]
+        hb = dict(slug=slug, priority=0.9, title=title+' | HyperFab', desc=desc, img='assets/img/'+market.photos[j],
+                  crumb=title,h1=title,lead=desc)
+        p = hub_page_meta(c,slug,hb)
+        depth = c['depth_home']+1
+        body = hub_hero(c,depth,slug,hb)
+        if j==0:
+            body = body.replace(MAIN+'/order/',market.order).replace(e(c['home']['btn1']),e(['قیمت و سفارش آنلاین FDM','Quote and order FDM'][i]))
+        else:
+            body = body.replace(MAIN+'/order/',MAIN+'/order/?m=cnc')
+        body += '<div class="wrap">'+market.menu(i,0).replace('href="','href="../')+'</div>'
+        body += home_cta(c)
+        p['schema'] = [org_schema(c),{'@type':'Service','url':SITE+p['path'],'name':title,'description':desc,'provider':{'@id':ORG_ID}}]
+        write(p['file'], head(c,p,depth)+header(c,p,depth)+body+footer(c,depth))
+        pages.append(p)
     return pages
 
 
-def sitemap(pages, extra_urls):
-    by_path = {p['path']: p for p in pages}
+def sitemap(pages):
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for p in pages:
-        a = by_path[p['alt_path']]
-        fa, en = (p, a) if p['lang'] == 'fa' else (a, p)
-        lastmod = f'<lastmod>{p["lastmod"]}</lastmod>' if p.get('lastmod') else ''
-        out.append(f'  <url><loc>{SITE}{p["path"]}</loc>{lastmod}'
-                   f'<xhtml:link rel="alternate" hreflang="fa" href="{SITE}{fa["path"]}"/>'
-                   f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}{en["path"]}"/>'
-                   f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{fa["path"]}"/></url>')
-    out.extend(f'  <url><loc>{u}</loc></url>' for u in extra_urls)
-    out.append('</urlset>\n')
-    write('sitemap.xml', '\n'.join(out))
+        if p['lang']!='fa': continue
+        urls = [SITE+prefix+p['path'][1:] for prefix in market.prefix]
+        links = ''.join(f'<xhtml:link rel="alternate" hreflang="{lang}" href="{url}"/>' for lang,url in zip(market.langs+['x-default'],urls+urls[:1]))
+        last = '<lastmod>'+p['lastmod']+'</lastmod>' if p.get('lastmod') else ''
+        out.extend(f'  <url><loc>{url}</loc>{last}{links}</url>' for url in urls)
+    write('sitemap.xml','\n'.join(out+['</urlset>\n']))
 
 
 # ---------------------------------------------------------------- llms-full.txt
@@ -1825,7 +1845,7 @@ def md_tool(c, key):
 
 def llms_full(langs):
     out = ['# HyperFab (هایپرفب) — full site content\n\n',
-           f'> Full text of every page of {SITE}/ in English and Persian, generated from the site sources on {TODAY}. '
+           f'> Full text of every page of {SITE}/ in English, Persian and Arabic, generated from the site sources on {TODAY}. '
            f'English pages come first, then Persian. Short index: {SITE}/llms.txt. '
            f'Main website and online ordering: {MAIN}/\n']
     for c in langs:
@@ -2086,13 +2106,13 @@ def main():
         for p in ['page_home'] + ['page_' + k for k in c['tool_keys']]:
             c[p]['lang'] = c['lang']
         pages += build_lang(c)
-    extra_urls = market.generate(write)
-    sitemap(pages, extra_urls)
+    extra_urls = arabic.generate(pages,WRITTEN,write,market)
+    sitemap(pages)
     llms_full((content_en.C, content_fa.C))
     llms_index(guides['fa'], guides['en'], projects['fa'], projects['en'])
     with open(os.path.join(ROOT,'llms-full.txt'),'a',encoding='utf8') as f:
         for u in extra_urls:
-            f.write('\n'+u+'\n'+" ".join(re.sub('<[^>]*>', ' ', WRITTEN[u[len(SITE)+1:]+'index.html'].split('<main>')[1]).split())+'\n')
+            f.write('\n'+u+'\n'+" ".join(re.sub('<[^>]*>', ' ', WRITTEN[u[len(SITE)+1:]+'index.html'].split('<main id="main">')[1].split('</main>')[0]).split())+'\n')
     purge_css()
     check_links()
     if WARNINGS:

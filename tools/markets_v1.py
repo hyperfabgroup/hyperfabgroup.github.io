@@ -1,6 +1,5 @@
-import json
 from common import SITE
-from urllib.parse import quote
+
 
 langs=['fa','en','ar-IQ']
 prefix=['/','/en/','/ar/']
@@ -25,42 +24,12 @@ copy=[
 order='https://hyperfab.ir/order/?m=fdm'
 def path(i,j):
     return prefix[i]+(slugs[j]+'/' if j>=0 else '')
-def alternate(j):
-    return ''.join(f'<link rel="alternate" hreflang="{lang}" href="{SITE}{path(i,j)}">' for i,lang in enumerate(langs))
-def menu(i,depth):
-    return '<nav class="jobs">'+''.join(f'<a href="{"../"*depth}{sl}/">{titles[i][j]}</a>' for j,sl in enumerate(slugs))+'</nav>'
-def generate(write):
-    urls=[]
-    for i,lang in enumerate(langs):
-        for j in (range(-1,5) if i==2 else range(3)):
-            url=SITE+path(i,j)
-            urls.append(url)
-            k=max(j,0)
-            title=titles[i][k] if j>=0 else 'تصنيع قطع حسب الطلب في طهران لعملاء العراق'
-            desc=copy[i][k] if j>=0 else 'تحتاج قطعة وحدة لو دفعة كاملة؟ ابدأ بسعر الطباعة ثلاثية الأبعاد أونلاين، أو اختَر خدمة التشغيل حسب الرسم وراسلنا بالعدد ومدينة الاستلام في العراق.'
-            depth=path(i,j).count('/')-1
-            root='../'*depth
-            switch=' · '.join(f'<a lang="{langs[n]}" href="{root}{path(n,j)[1:] or "./"}">{label}</a>' for n,label in enumerate(['فارسی','English','العربية']))
-            action=['استعلام آنلاین و ثبت سفارش FDM','Get an FDM quote and order','احسب سعر طباعة FDM وسجّل الطلب'][i]
-            button=f'<a class="primary" href="{order}">{action}</a>' if j<=0 else ''
-            note=['برای استعلام، نقشه و تعداد را به پشتیبانی بفرستید.','Send drawings and quantities to our team. Confirm international delivery and payment before ordering.','التصنيع في طهران، إيران. أرسل الملف والمادة والعدد ومدينة الاستلام على تلغرام أولاً. ننسّق الشحن والدفع لكل طلب قبل التأكيد. للتسجيل في hyperfab.ir اختَر البريد الإلكتروني واستلم رمز التفعيل بدون رسالة SMS.'][i]
-            if i==2:
-                button='<a class="primary" href="https://t.me/HyperfabAdmin">أرسل مشروعك على تلغرام</a> '+button.replace('class="primary"', 'style="display:block;margin-top:12px"')
-            msg=quote('السلام عليكم، أريد '+title+'، العدد: … المدينة: …') if i==2 else quote(title)
-            data=json.dumps({'@context':'https://schema.org','@type':'Service' if j>=0 else 'WebPage','name':title,'url':url,'description':desc,'provider':{'@type':'Organization','name':'HyperFab','url':'https://hyperfab.ir/','telephone':'+989962233898'}},ensure_ascii=False)
-            write(path(i,j)[1:]+'index.html',f"""<!doctype html>
-<html lang="{lang}" dir="{'ltr' if i==1 else 'rtl'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title} | HyperFab</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">
-{alternate(j)}<link rel="alternate" hreflang="x-default" href="{SITE}{path(0,j)}">
-<link rel="stylesheet" href="{root}assets/iraq-v1.css"><script defer src="{root}assets/analytics.js"></script><script type="application/ld+json">{data}</script></head>
-<body><header><a href="{'../' if j>=0 else './'}">HyperFab</a><nav>{switch}</nav></header>
-<main><section><div><small dir="ltr">HYPERFAB / TEHRAN</small><h1>{title}</h1><p>{desc}</p>{button}</div><img src="{root}assets/img/{photos[k]}" alt=""></section>
-<aside><p>{note}</p><a href="https://t.me/HyperfabAdmin">Telegram @HyperfabAdmin</a> · <a href="https://wa.me/989962233898?text={msg}">WhatsApp <bdi dir="ltr">+98 996 223 3898</bdi></a> · <a href="mailto:info@hyperfab.ir">info@hyperfab.ir</a></aside>
-{menu(i,int(j>=0))}</main></body></html>""")
-    return urls
 
 def ar_link(fa):
-    for j in (-1,3,4):
-        if fa==SITE+path(0,j):
-            return f'<link rel="alternate" hreflang="ar-IQ" href="{SITE}{path(2,j)}">'
-    return ''
+    return f'<link rel="alternate" hreflang="ar-IQ" href="{SITE}/ar/{fa[len(SITE)+1:]}">'
+
+def menu(i,depth):
+    return '<nav class="priority-links">'+''.join(f'<a href="{sl}/">{titles[i][j]}</a>' for j,sl in enumerate(slugs))+'</nav>'
+
+def switch(i,slug,depth):
+    return ''.join(f'<a class="icon-btn lang-btn" hreflang="{langs[n]}" lang="{langs[n]}" href="{"../"*depth+prefix[n][1:]+slug or "./"}">{label}</a>' for n,label in enumerate(['فا','EN','عربي']) if n!=i)

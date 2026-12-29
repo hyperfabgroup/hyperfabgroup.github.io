@@ -327,3 +327,17 @@
 
 /* برچسب پررنگ فارسی در فهرست تیک‌دار: قالب direction:ltr می‌دهد و دونقطه سمت اشتباه می‌افتد */
 [dir="rtl"] .hfs-dg-item p b{direction:rtl}
+
+/* Shared service priorities and support channels, v2 */
+.priority-links,.project-support .wrap{display:flex;justify-content:center;gap:6px 20px;flex-wrap:wrap;align-items:center}
+.priority-links{padding:18px 0;font-weight:700}
+.priority-links a{color:#912233}
+.priority-links a:hover,.project-support a:hover{text-decoration:underline}
+.project-support .wrap{font-size:13px;padding-block:6px}
+.project-support a{white-space:nowrap}
+.site-header .lang-btn{width:auto;min-width:36px;padding-inline:5px;font-family:inherit}
+html[dir=rtl] main p{text-align:justify;text-align-last:right}
+html[dir=rtl] main :is(h1,h2,h3,h4,li,th,td){text-align:right}
+main figure,main table{margin-inline:auto}
+main figcaption,main caption{text-align:center}
+@media(max-width:600px){.project-support .wrap{gap:2px 12px;font-size:12px}.priority-links{justify-content:start;padding-inline:8px}}
