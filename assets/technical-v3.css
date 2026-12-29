@@ -22,3 +22,11 @@
 .techlink3{display:block;margin:12px auto}
 @media(max-width:600px){.tech3 tr,.tech3 td,.tech3 th{display:block;width:auto}}
 .tech3 video{display:block;width:min(100%,320px);aspect-ratio:9/16;margin:auto;background:#171d2b;border-radius:12px}
+#workshop-gallery{scroll-margin-top:90px}
+.photos31{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.photos31 figure{margin:0 auto;width:100%}
+.photos31 a{display:block;background:#172032;border-radius:14px}
+.photos31 img{width:100%;height:clamp(245px,32vw,400px);object-fit:contain}
+.photos31 figcaption{line-height:1.7;text-align:center;text-align-last:center}
+@media(max-width:650px){.photos31{grid-template-columns:1fr}.photos31 img{height:auto;max-height:65vh}}
+.photos31 figure:last-child:nth-child(odd){grid-column:1/-1;max-width:440px}

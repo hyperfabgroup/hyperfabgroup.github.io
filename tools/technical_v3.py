@@ -5,6 +5,7 @@ from html import escape
 from pathlib import Path
 
 from common import SITE
+from gallery_v31 import GROUPS, gallery
 from markets_v1 import prefix, langs, slugs
 
 GEAR = 'gear-manufacturing'
@@ -101,6 +102,8 @@ def generate(pages, written, write):
                 extra = f'<h2>{directory}</h2><p>{local[path][4]}</p><a href="../{route(path)}">{local[path][1]}</a>'
             if path in ('tekeyab','3-axis-cnc'):
                 extra += workshop(path, asset)
+            if path in GROUPS:
+                extra += gallery(path, asset, i)
             if extra:
                 block = f'<section class="wrap tech3" id="technical">{extra}</section>'
                 doc = doc.replace('</section>','</section>'+block,1) if path=='guides' else doc.replace('</main>',block+'</main>')
@@ -145,6 +148,8 @@ def generate(pages, written, write):
                 body += gear_body(t).replace('../assets/',asset_root)
             if key in ('tekeyab','3-axis-cnc','cnc-machining','cnc-turning'):
                 body += workshop(key, ('../../' if i else '../')+'assets/')
+            if key in GROUPS:
+                body += gallery(key, ("../../" if i else "../")+"assets/", i)
             body += '<table><caption>'+t('چک‌لیست پیش از سفارش','Pre-order checklist','قبل إرسال الطلب')+'</caption><tbody>'
             for label,value in [(t('پارامترهای مهم','Key parameters','المواصفات المهمة'),params),(t('فایل و نقشه','Files and drawing','الملفات والرسم'),drawing),(t('پیشگیری از خطا','Preventing errors','تفادي الأخطاء'),risk)]:
                 body += f'<tr><th scope="row">{label}</th><td>{value}</td></tr>'
