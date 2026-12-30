@@ -740,6 +740,7 @@ def home_cta(c):
 
 
 def page_home(c):
+    import glance_v32
     depth = c['depth_home']
     h = c['home']
     i = int(c['lang']=='en')
@@ -766,7 +767,7 @@ def page_home(c):
 	<div class="wrap">
 		<div class="hf-panel about-panel summary-panel">
 			<div class="sec-head"><div class="kicker">{h['sum_kicker']}</div><h2>{e(h['sum_title'])}</h2></div>
-			<div class="about-body">{prose(h['sum_paras'])}</div>
+			{glance_v32.render(i, depth)}
 		</div>
 	</div>
 </section>

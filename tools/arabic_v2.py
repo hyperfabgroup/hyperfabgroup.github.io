@@ -19,8 +19,12 @@ def localize(src,lookup):
 
 def generate(pages,written,write,market):
     translations={}
+    from glance_v32 import ITEMS
     for f in sorted(catalog.glob('ar_*_v2.json')):
         translations.update(json.loads(f.read_text()))
+    for _, fa, en, ar in ITEMS:
+        for source, target in zip(en, ar):
+            translations.setdefault(source, target)
     for j in range(5):
         translations[market.titles[1][j]]=market.titles[2][j]
         translations[market.titles[1][j]+' | HyperFab']=market.titles[2][j]+' | هايبرفب'
