@@ -20,8 +20,10 @@ def localize(src,lookup):
 def generate(pages,written,write,market):
     translations={}
     from glance_v32 import ITEMS
+    from directory_v33 import LABELS
     for f in sorted(catalog.glob('ar_*_v2.json')):
         translations.update(json.loads(f.read_text()))
+    translations.update({en: ar for _, en, ar in LABELS.values() if en not in translations})
     for _, fa, en, ar in ITEMS:
         for source, target in zip(en, ar):
             translations.setdefault(source, target)

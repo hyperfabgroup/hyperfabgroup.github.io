@@ -292,8 +292,9 @@ def nav_items(c):
              ('contact', L['contact'], 'contact/', [])]
     if c.get('guides'):
         # راهنماها بعد از «ابزارها»؛ زیرمنو تا ۸ راهنمای تازه‌تر را نشان می‌دهد
+        from directory_v33 import LABELS
         kids = [('guides', L['all_guides'], 'guides/')] + [
-            ('guides:' + g['slug'], g.get('short') or g['title'], 'guides/' + g['slug'] + '/') for g in c['guides'][:8]]
+            ('guides:' + g['slug'], LABELS[g['slug']][int(c['lang']=='en')] if g['slug'] in LABELS else g.get('short') or g['title'], 'guides/' + g['slug'] + '/') for g in c['guides'][:8]]
         items.insert(4, ('guides', L['guides'], 'guides/', kids))
     return items
 

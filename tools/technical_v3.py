@@ -6,6 +6,7 @@ from pathlib import Path
 
 from common import SITE
 from gallery_v31 import GROUPS, gallery
+from directory_v33 import card
 from markets_v1 import prefix, langs, slugs
 
 GEAR = 'gear-manufacturing'
@@ -92,8 +93,8 @@ def generate(pages, written, write):
             if path in ('','industrial'):
                 extra = f'<h2>{link}</h2><p>{batch}</p>'
             if path in ('guides','industrial','services',''):
-                listing = ''.join(f'<a href="{root}{route(k)}">{local[k][0]}</a>' for k in keys)
-                extra += f'<h2>{directory}</h2><div class="techgrid3">{listing}</div>' if path=='guides' else f'<a href="{root}guides/#technical">{directory}</a>'
+                listing = "".join(card(k, root+route(k), local[k][0]) for k in keys)
+                extra += f'<h2>{directory}</h2><div class="directory33">{listing}</div>' if path=='guides' else f'<a href="{root}guides/#technical">{directory}</a>'
             if path=='services':
                 for key, anchor in ONLINE.items():
                     doc = re.sub(f'(<article class="svc-detail" id="{anchor}">.*?)</article>',

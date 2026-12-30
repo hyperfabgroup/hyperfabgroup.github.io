@@ -30,3 +30,27 @@
 .photos31 figcaption{line-height:1.7;text-align:center;text-align-last:center}
 @media(max-width:650px){.photos31{grid-template-columns:1fr}.photos31 img{height:auto;max-height:65vh}}
 .photos31 figure:last-child:nth-child(odd){grid-column:1/-1;max-width:440px}
+
+/* Illustrated guide directory v3.3 */
+#technical:has(.directory33){max-width:1220px;scroll-margin-top:90px;padding:clamp(15px,2.4vw,32px)}
+#technical:has(.directory33) h2{margin:0 0 22px;padding-inline-start:13px;border-inline-start:4px solid var(--accent);line-height:1.4}
+.directory33{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.directory33 a{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;min-height:72px;padding:12px 14px;background:#fff;border:1px solid #dce3ec;border-radius:13px;text-decoration:none;color:#19283e;font-size:15px;font-weight:650;line-height:1.6;transition:border-color .16s,background .16s}
+.directory33 svg{width:42px;height:42px;box-sizing:border-box;padding:7px;background:#f1f5fa;border-radius:11px}
+.directory33 a::after{content:"";width:7px;height:7px;border-block-start:2px solid #78879b;border-inline-end:2px solid #78879b;transform:rotate(45deg)}
+[dir=rtl] .directory33 a::after{transform:rotate(-45deg)}
+.tech3 .directory33 a:is(:hover,:focus-visible){opacity:1;border-color:#de334e;background:#fff7f8}
+.directory33 a:is(:hover,:focus-visible) svg{background:white}
+.directory33 a:is(:hover,:focus-visible)::after{border-color:var(--accent)}
+.main-nav .sub-menu{direction:inherit;text-align:start}
+@media(min-width:961px){.main-nav .sub-menu{max-height:calc(100dvh - 96px);overflow-y:auto;overscroll-behavior:contain}.main-nav .sub-menu a{padding-block:6px}}
+@media(max-width:960px){.main-nav.open{max-height:calc(100dvh - var(--hf-head-h));overflow-y:auto}.directory33{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.directory33{grid-template-columns:1fr;gap:6px}.directory33 a{min-height:54px;padding:7px 12px;font-size:14px}.directory33 svg{width:36px;height:36px;padding:5px}#technical:has(.directory33) h2{margin-bottom:14px;font-size:19px}}
+@media(max-width:960px){
+ .main-nav>ul>.menu-item-has-children{display:grid;grid-template-columns:minmax(0,1fr) 72px;align-items:stretch}
+ .main-nav>ul>.menu-item-has-children>a{padding-inline:12px;min-height:46px}
+ .main-nav .hf-sub-toggle{position:relative;width:100%;min-height:46px}
+ .main-nav .hf-sub-toggle::before{left:calc(50% - 6px)}
+ .main-nav .hf-sub-toggle::after{inset-inline-start:0;inset-inline-end:auto}
+ .main-nav .sub-menu{grid-column:1/-1}
+}
