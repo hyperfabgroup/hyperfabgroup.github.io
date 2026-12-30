@@ -1,0 +1,121 @@
+{
+  "gear-manufacturing": [
+    [
+      "لقی دنده فاصله‌ی آزاد بین پهلوهای دندانه‌های درگیر است. اگر تغییر جهت حرکت مهم است، لقی مجاز مجموعه را هم تعیین کنید.",
+      "لطفاً قیمت ساخت ۱۵۰ چرخ‌دنده‌ی ساده از فولاد C45 را طبق STEP و PDF پیوست اعلام کنید. مدول ۲ میلی‌متر، ۳۰ دندانه، زاویه‌ی فشار ۲۰ درجه، پهنا ۱۵ میلی‌متر و سوراخ مرکزی ۲۰ H7 میلی‌متر است. تلرانس سوراخ برای نصب روی شفت مهم است.",
+      "آیا قطر بیرونی برای ساخت جایگزین کافی است؟ خیر، تعداد دندانه‌ها را بشمارید و اطلاعات چرخ مقابل یا نمونه‌ی اصلی را هم بفرستید."
+    ],
+    [
+      "Backlash is the clearance between mating tooth flanks. Specify allowable backlash for the assembled pair if direction reversals matter.",
+      "Please quote 150 C45 steel spur gears to the attached STEP and PDF. Module 2 mm, 30 teeth, 20° pressure angle, 15 mm face width. The 20 mm H7 bore is critical for the shaft fit.",
+      "Is outside diameter enough to order a replacement? No. Count the teeth and provide the original gear or details of the mating gear."
+    ],
+    [
+      "الخلوص بين التروس هو الفراغ بين جوانب الأسنان المتعاشقة. حدّد الخلوص المقبول بعد التجميع إذا كان اتجاه الدوران يتغير.",
+      "أرجو تسعير 150 ترسًا مستقيم الأسنان من فولاذ C45 حسب ملفي STEP وPDF المرفقين. الموديول 2 مم، وعدد الأسنان 30، وزاوية الضغط 20 درجة، والعرض 15 مم. قطر الثقب 20 مم بسماحية H7 ضروري للتركيب على العمود.",
+      "هل يكفي القطر الخارجي لطلب ترس بديل؟ لا، احسب عدد الأسنان وأرسل الترس الأصلي أو بيانات الترس المقابل."
+    ]
+  ],
+  "welding": [
+    [
+      "خال‌جوش اتصال کوتاهی برای نگه داشتن قطعات پیش از جوش نهایی است. پیش از تکمیل درزها ابعاد مونتاژ را کنترل کنید.",
+      "لطفاً جوشکاری TIG ده فریم استیل ۳۰۴ را طبق فایل مونتاژ STEP و نقشه‌ی PDF قیمت بدهید. قوطی ۲۵ در ۲۵ با ضخامت ۲ میلی‌متر است. اختلاف دو قطر فریم ۴۰۰ در ۶۰۰ میلی‌متری پس از سرد شدن حداکثر ۲ میلی‌متر باشد.",
+      "آیا باید همه‌ی جوش‌ها صاف شوند؟ خیر، فقط محل‌های نیازمند پرداخت را روی نقشه مشخص کنید تا اندازه‌ی موثر جوش حفظ شود."
+    ],
+    [
+      "A tack weld briefly joins parts to hold alignment before final welding. Check assembly dimensions before completing the seams.",
+      "Please quote TIG welding of 10 frames in 304 stainless steel to the attached STEP assembly and PDF. Use 25 × 25 mm square tube with a 2 mm wall. The diagonals of each 400 × 600 mm frame must differ by no more than 2 mm after cooling.",
+      "Should all welds be ground flush? No. Mark only the surfaces requiring grinding and preserve the specified weld size."
+    ],
+    [
+      "لحام التثبيت هو لحام قصير يحفظ مواضع الأجزاء قبل اللحام النهائي. راجع أبعاد التجميع قبل إكمال الدرزات.",
+      "أرجو تسعير لحام TIG لعشرة إطارات ستانلس ستيل 304 حسب نموذج STEP ورسم PDF المرفقين. مقطع البوكس 25 × 25 مم وسماكة جداره 2 مم. أبعاد الإطار 400 × 600 مم والفرق بين قطريه بعد التبريد لا يتجاوز 2 مم.",
+      "هل يجب جلخ جميع الدرزات حتى تستوي مع السطح؟ لا، حدّد مواضع الجلخ الضرورية فقط مع الحفاظ على مقاس اللحام المطلوب."
+    ]
+  ],
+  "plating-anodizing": [
+    [
+      "ماسک‌کاری یعنی محافظت موقت از بخشی که باید بدون پوشش بماند. مرز آن را روی نقشه اندازه‌گذاری کنید.",
+      "لطفاً آنودایز مشکی ۸۰ قاب آلومینیوم 6061-T6 به ابعاد ۱۲۰ در ۸۰ در ۲۵ میلی‌متر را طبق STEP و PDF پیوست قیمت بدهید. ضخامت لایه ۱۵ تا ۲۰ میکرومتر باشد و محل اتصال زمین به قطر ۱۲ میلی‌متر بدون پوشش بماند.",
+      "آیا خط ابزار زیر آنودایز پنهان می‌شود؟ معمولاً دیده می‌شود. اگر ظاهر مهم است، پرداخت اولیه و نمونه‌ی مرجع را قبل از پوشش تعیین کنید."
+    ],
+    [
+      "Masking temporarily protects an area that must remain uncoated. Dimension its boundary on the drawing.",
+      "Please quote black anodizing for 80 aluminium 6061-T6 housings measuring 120 × 80 × 25 mm per attached STEP and PDF. Specify a 15–20 µm coating and leave the marked 12 mm diameter grounding pad bare.",
+      "Will anodizing hide tool marks? They usually remain visible. Agree on surface preparation and a reference sample before finishing if appearance matters."
+    ],
+    [
+      "التغطية المؤقتة تحمي المنطقة التي يجب أن تبقى دون طلاء. بيّن أبعاد حدودها على الرسم.",
+      "أرجو تسعير الأنودة السوداء لعدد 80 غلافًا من ألمنيوم 6061-T6 بأبعاد 120 × 80 × 25 مم وفق ملفي STEP وPDF المرفقين. السماكة المطلوبة 15 إلى 20 ميكرومترًا، مع إبقاء موضع التأريض المحدد بقطر 12 مم دون أنودة.",
+      "هل تخفي الأنودة آثار أدوات القطع؟ تبقى ظاهرة غالبًا. اتفق على تحضير السطح وعينة مرجعية قبل الأنودة إذا كان المظهر مهمًا."
+    ]
+  ],
+  "powder-coating": [
+    [
+      "ضخامت فیلم خشک ضخامت رنگ پس از پخت است. برای کنترل آن، نقاط اندازه‌گیری را روی سطوح اصلی مشخص کنید.",
+      "لطفاً رنگ پودری پلی‌استر مشکی مات RAL 9005 برای ۶۰ پایه‌ی فولادی St37 به ابعاد ۱۵۰ در ۱۰۰ در ۵۰ میلی‌متر را طبق PDF و STEP پیوست قیمت بدهید. ضخامت رنگ روی سطح بیرونی ۶۰ تا ۸۰ میکرومتر باشد و دو رزوه‌ی M6 رنگ نشوند.",
+      "آیا قطعه را با واشر لاستیکی بفرستم؟ بهتر است واشر جدا شود، مگر اینکه سازگاری آن با شست‌وشو و دمای پخت تایید شده باشد."
+    ],
+    [
+      "Dry film thickness is the coating thickness after curing. Mark the measurement points on the main surfaces.",
+      "Please quote matte black RAL 9005 polyester powder coating for 60 St37 steel brackets measuring 150 × 100 × 50 mm per attached PDF and STEP. Target 60–80 µm on the outside face and mask both M6 threads.",
+      "Should I send the part with its rubber seal installed? Remove it unless compatibility with cleaning and curing temperatures has been confirmed."
+    ],
+    [
+      "سماكة الطبقة الجافة هي سماكة الدهان بعد المعالجة في الفرن. حدّد نقاط القياس على الأسطح الرئيسية.",
+      "أرجو تسعير دهان 60 حاملًا من فولاذ St37 بأبعاد 150 × 100 × 50 مم ببودرة بوليستر سوداء مطفية RAL 9005 حسب ملفي PDF وSTEP. السماكة المطلوبة على الوجه الخارجي 60 إلى 80 ميكرومترًا مع حماية الثقبين الملولبين M6 من الدهان.",
+      "هل أرسل القطعة والحشية المطاطية مركّبة؟ انزع الحشية ما لم تتأكد من تحملها مواد التنظيف وحرارة الفرن."
+    ]
+  ],
+  "tekeyab": [
+    [
+      "پهنای برش مقدار ماده‌ای است که تیغه در هر برش حذف می‌کند. هنگام تقسیم یک شاخه آن را به مجموع طول قطعات اضافه کنید.",
+      "لطفاً تامین و برش ۸ تکه میلگرد برنجی CW614N با قطر اسمی ۲۵ میلی‌متر و طول هر تکه ۱۲۰ تا ۱۲۲ میلی‌متر را طبق فهرست برش PDF پیوست قیمت بدهید. طول قابل استفاده‌ی هیچ تکه‌ای کمتر از ۱۲۰ میلی‌متر نباشد.",
+      "اگر گرید را ندانم، عکس کافی است؟ عکس شکل مقطع را نشان می‌دهد. برای تشخیص گرید، مشخصات خرید قبلی یا گواهی ماده را بررسی کنید."
+    ],
+    [
+      "Kerf is the material removed by the blade in each cut. Include it when calculating how many blanks fit on one bar.",
+      "Please quote supply and cutting of eight CW614N brass bar blanks, nominal diameter 25 mm, each 120–122 mm long, per attached PDF cut list. Minimum usable length is 120 mm for each blank.",
+      "Can a photo identify the grade? A photo shows the shape. Check previous purchase records or a material certificate for the grade."
+    ],
+    [
+      "عرض القص هو مقدار الخام الذي تزيله الشفرة في كل قصّة. احسبه عند تحديد عدد القطع الممكن استخراجها من قضيب واحد.",
+      "أرجو تسعير توريد وقص ثماني قطع من قضيب نحاس أصفر CW614N بقطر اسمي 25 مم وطول 120 إلى 122 مم لكل قطعة حسب قائمة القص المرفقة بصيغة PDF. الحد الأدنى للطول الصالح للاستخدام 120 مم لكل قطعة.",
+      "هل تكفي الصورة لمعرفة نوع السبيكة؟ توضح الصورة شكل المقطع. راجع مستندات الشراء السابقة أو شهادة المادة لمعرفة السبيكة."
+    ]
+  ],
+  "price-estimator": [
+    [
+      "ارتفاع لایه ضخامت هر لایه‌ی چاپ است. برای مقایسه‌ی دو قیمت، ارتفاع لایه و جهت چاپ را ثابت نگه دارید.",
+      "لطفاً قیمت چاپ FDM تعداد ۱۲ گیره از PETG مشکی را طبق فایل 3MF پیوست با ارتفاع لایه‌ی ۰٫۲ میلی‌متر اعلام کنید. عرض شیار طبق نقشه‌ی PDF باید ۸٫۲ تا ۸٫۶ میلی‌متر باشد. امکان رعایت این محدوده را هم بررسی کنید.",
+      "برای ۱۲ قطعه‌ی یکسان باید مدل را ۱۲ بار کپی کنم؟ اگر فرم تعداد دارد، فایل یک قطعه را بارگذاری کنید و تعداد را ۱۲ بگذارید."
+    ],
+    [
+      "Layer height is the thickness of each printed layer. Keep it and the print orientation fixed when comparing quotes.",
+      "Please estimate FDM printing of 12 black PETG clips from the attached 3MF at 0.2 mm layer height. The slot must be 8.2–8.6 mm wide as marked in the PDF. Please check whether that range is achievable.",
+      "Should I duplicate the model 12 times for identical parts? If the form has a quantity field, upload one part and set the quantity to 12."
+    ],
+    [
+      "ارتفاع الطبقة هو سماكة كل طبقة مطبوعة. ثبّت الارتفاع واتجاه الطباعة عند مقارنة الأسعار.",
+      "أرجو تقدير كلفة طباعة 12 مشبكًا بتقنية FDM من PETG الأسود حسب ملف 3MF المرفق بارتفاع طبقة 0.2 مم. عرض الشق المطلوب بين 8.2 و8.6 مم حسب رسم PDF. يرجى مراجعة إمكانية تحقيق هذا المجال.",
+      "هل أكرر النموذج 12 مرة للقطع المتطابقة؟ إذا كانت الاستمارة تتضمن خانة للعدد، ارفع نموذج قطعة واحدة وأدخل العدد 12."
+    ]
+  ],
+  "cnc-machining": [
+    [
+      "سطح مبنا مرجعی برای اندازه‌گیری موقعیت ویژگی‌های قطعه است. سطحی را انتخاب کنید که هنگام مونتاژ محل قطعه را تعیین می‌کند.",
+      "لطفاً فرز CNC تعداد ۲۰ صفحه‌ی آلومینیوم 6061-T6 به ابعاد ۱۲۰ در ۸۰ در ۱۰ میلی‌متر را طبق STEP و PDF پیوست قیمت بدهید. فاصله‌ی مرکز تا مرکز دو سوراخ پین با قطر ۶ میلی‌متر باید ۶۰ ± ۰٫۰۳ میلی‌متر باشد.",
+      "آیا مدل سه‌بعدی عمق رزوه را مشخص می‌کند؟ همیشه نه. برای سوراخ کور، عمق رزوه‌ی مفید و عمق سوراخ‌کاری را جداگانه روی نقشه بنویسید."
+    ],
+    [
+      "A datum surface provides a reference for locating features. Choose a face that locates the part during assembly.",
+      "Please quote CNC milling of 20 aluminium 6061-T6 plates, 120 × 80 × 10 mm, to the attached STEP and PDF. The two 6 mm diameter locating holes require a centre distance of 60 ± 0.03 mm.",
+      "Does a 3D model show thread depth? Not always. For blind holes, dimension usable thread depth and drilled depth separately on the drawing."
+    ],
+    [
+      "السطح المرجعي هو السطح المعتمد لتحديد مواضع تفاصيل القطعة. اختر وجهًا يحدد موضعها أثناء التجميع.",
+      "أرجو تسعير تفريز 20 صفيحة ألمنيوم 6061-T6 باستخدام CNC بأبعاد 120 × 80 × 10 مم حسب ملفي STEP وPDF المرفقين. قطر كل ثقب من ثقبي التمركز 6 مم والمسافة المطلوبة بين مركزيهما 60 ± 0.03 مم.",
+      "هل يوضح النموذج ثلاثي الأبعاد عمق السن اللولبي؟ ليس دائمًا. للثقب غير النافذ حدّد عمق اللولب المفيد وعمق الثقب كلًا على حدة في الرسم."
+    ]
+  ]
+}

@@ -286,9 +286,11 @@ def nav_items(c):
         (k, c[k]['hero']['crumb'], c['page_' + k]['path'][len(c['home_path']):]) for k in INDUSTRIAL_KEYS]
     industrial[1:] = sorted(industrial[1:],key=lambda entry: {'cnc-turning/':0,'tube-laser-cutting/':1}.get(entry[2],2))
     tools = [('estimator', c['est_name'], 'price-estimator/'), ('tekeyab', c['tek_name'], 'tekeyab/')]
+    from ordering_v34 import PORTFOLIO
+    portfolio_menu = [(None, entry[1 + int(c['lang']=='en')], 'portfolio/' + ('#'+entry[0] if entry[0] else '')) for entry in PORTFOLIO]
     items = [('home', L['home'], '', []), ('services', L['services'], 'services/', online),
              ('industrial', L['industrial'], 'industrial/', industrial), ('tools', L['tools'], 'price-estimator/', tools),
-             ('portfolio', L['portfolio'], 'portfolio/', []), ('about', L['about'], 'about/', []),
+             ('portfolio', L['portfolio'], 'portfolio/', portfolio_menu), ('about', L['about'], 'about/', []),
              ('contact', L['contact'], 'contact/', [])]
     if c.get('guides'):
         # راهنماها بعد از «ابزارها»؛ زیرمنو تا ۸ راهنمای تازه‌تر را نشان می‌دهد

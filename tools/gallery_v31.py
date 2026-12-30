@@ -31,6 +31,11 @@ def gallery(key, asset, i):
                   ' نفّذت ورشنا الشريكة عمليات التفريز الظاهرة هنا.')[i]
     cards = []
     for number in GROUPS[key]:
+        if key == 'portfolio' and number in (90,97):
+            group = 'milling' if number==90 else 'inspection'
+            from ordering_v34 import PORTFOLIO
+            heading_text = next(row[i+1] for row in PORTFOLIO if row[0]==group)
+            cards.append(f'<h3 id="{group}">{heading_text}</h3>')
         caption = CAPTIONS[number][i]
         url = f'{asset}workshop/p{number}-v31.webp'
         cards.append(f'<figure><a href="{url}"><img src="{url}" loading="lazy" decoding="async" alt="{caption}"></a><figcaption>{caption}</figcaption></figure>')

@@ -1,0 +1,121 @@
+{
+  "cnc-turning": [
+    [
+      "لقی قطری برابر اختلاف قطر سوراخ و محور است. برای اطمینان از حرکت آزاد، کوچک‌ترین سوراخ مجاز را با بزرگ‌ترین محور مجاز مقایسه کنید.",
+      "لطفاً قیمت تراش ۲۵۰ بوش برنجی CW614N به طول ۲۵ و قطر بیرونی ۲۲ میلی‌متر را اعلام کنید. قطر سوراخ نهایی باید بین ۱۴٫۰۲ و ۱۴٫۰۵ میلی‌متر باشد. مدل STEP و نقشه‌ی PDF پیوست است.",
+      "برای سفارش بوش، محور را هم بفرستم؟ اگر ابعاد و تلرانس محور را ندارید، نمونه‌ی سالم آن برای بررسی انطباق مفید است. محور فرسوده ممکن است اندازه‌ی اصلی را نشان ندهد."
+    ],
+    [
+      "Diametral clearance is bore diameter minus shaft diameter. Compare the smallest permitted bore with the largest permitted shaft to check for free movement.",
+      "Please quote 250 turned CW614N brass bushes, 25 mm long and 22 mm outside diameter. Finished bore limits are 14.02 to 14.05 mm. STEP model and PDF drawing attached.",
+      "Should I send the shaft with my bush enquiry? If shaft dimensions and tolerances are unknown, an unworn sample helps assess the fit. A worn shaft may no longer represent the original size."
+    ],
+    [
+      "الخلوص القطري هو الفرق بين قطر الثقب وقطر المحور. للتحقّق من حرية الحركة، قارن أصغر قطر مسموح للثقب بأكبر قطر مسموح للمحور.",
+      "أرجو تسعير خراطة 250 جلبة من النحاس الأصفر CW614N بطول 25 مم وقطر خارجي 22 مم. المطلوب أن يكون قطر الثقب النهائي بين 14.02 و14.05 مم. أرفقت نموذج STEP ورسم PDF.",
+      "هل أرسل المحور مع طلب الجلبة؟ إذا لم تعرف أبعاده وسماحياته، تفيد عيّنة سليمة في تقييم التزاوج. قد لا يعكس المحور المهترئ المقاس الأصلي."
+    ]
+  ],
+  "tube-laser-cutting": [
+    [
+      "وجه مرجع سطحی است که جهت قطعه را تعیین می‌کند. آن را روی نقشه علامت بزنید تا سوراخ روی دیواره‌ی مقابل بریده نشود.",
+      "لطفاً برای برش لیزر ۱۲۰ قوطی فولادی S235 با مقطع ۴۰×۴۰، ضخامت ۲ و طول ۷۵۰ میلی‌متر قیمت بدهید. سوراخ ۱۰ میلی‌متری فقط روی وجه A، وسط عرض و در فاصله‌ی ۵۰ میلی‌متری از سر چپ باشد. STEP و PDF پیوست است.",
+      "برای قطعه‌ی چپ و راست یک فایل کافی است؟ اگر با چرخش منطبق نمی‌شوند، برای هر سمت مدل و تعداد جداگانه بفرستید."
+    ],
+    [
+      "A reference face establishes part orientation. Mark it on the drawing to prevent holes being cut in the opposite wall.",
+      "Please quote laser cutting 120 S235 steel box sections, 40 × 40 mm, 2 mm wall and 750 mm long. Cut one 10 mm hole through face A only, centred across the face and 50 mm from the left end. STEP and PDF attached.",
+      "Can I use one file for left and right parts? If rotating one cannot make it match the other, send separate models and quantities."
+    ],
+    [
+      "الوجه المرجعي يحدّد اتجاه القطعة. علّمه على الرسم لتجنّب قصّ الثقب على الجدار المقابل.",
+      "أرجو تسعير قصّ 120 قطعة بوكس فولاذ S235 بالليزر، مقطع 40 × 40 مم وسماكة 2 مم وطول 750 مم. ثقب بقطر 10 مم على الوجه A فقط في منتصف عرضه وعلى بُعد 50 مم من الطرف الأيسر. أرفقت STEP وPDF.",
+      "هل يكفي ملف واحد لقطع اليمين واليسار؟ إذا لم تتطابق القطعتان عند تدوير إحداهما، أرسل نموذجاً وعدداً مستقلّين لكل جهة."
+    ]
+  ],
+  "punching": [
+    [
+      "پل بین دو سوراخ مقدار ماده‌ی باقی‌مانده بین لبه‌های آن‌هاست. برای سوراخ‌های هم‌اندازه، قطر را از فاصله‌ی مرکز تا مرکز کم کنید.",
+      "لطفاً هزینه‌ی قالب و پانچ ۲۰۰۰ ورق فولادی DC01 با ابعاد ۱۰۰×۶۰ و ضخامت ۱٫۵ میلی‌متر را جداگانه اعلام کنید. فاصله‌ی مرکز دو سوراخ ۸ میلی‌متری باید ۴۰±۰٫۲ میلی‌متر باشد. DXF و نقشه‌ی PDF پیوست است.",
+      "آیا جهت پلیسه مهم است؟ بله، به‌ویژه وقتی سطح روی واشر آب‌بندی می‌نشیند. روی نقشه مشخص کنید کدام سمت باید کاملاً پلیسه‌گیری شود."
+    ],
+    [
+      "The web between holes is the material left between their edges. For equal round holes, subtract one diameter from the centre spacing.",
+      "Please quote tooling separately from punching 2,000 DC01 steel sheets, 100 × 60 mm and 1.5 mm thick. The two 8 mm holes require 40 ± 0.2 mm centre spacing. DXF and PDF drawing attached.",
+      "Does burr direction matter? Yes, especially where a face seats against a gasket. Mark which face must be fully deburred."
+    ],
+    [
+      "الجسر بين ثقبين هو المعدن المتبقي بين حافتيهما. للثقبين الدائريين المتساويين اطرح قطر ثقب واحد من المسافة بين المركزين.",
+      "أرجو تسعير القالب بشكل منفصل عن تخريم 2000 صفيحة فولاذ DC01 بأبعاد 100 × 60 مم وسماكة 1.5 مم. المسافة بين مركزي الثقبين بقطر 8 مم هي 40 ± 0.2 مم. أرفقت DXF ورسم PDF.",
+      "هل يهم اتجاه الزوائد؟ نعم، خصوصاً عند ملامسة حشية مانعة للتسرّب. حدّد الوجه الذي يجب إزالة الزوائد عنه بالكامل."
+    ]
+  ],
+  "thread-rolling": [
+    [
+      "گام رزوه فاصله‌ی محوری دو قله‌ی متوالی است. برای اندازه‌گیری دستی، فاصله‌ی قله‌ی اول تا یازدهم را بر ۱۰ تقسیم کنید.",
+      "لطفاً قیمت رولینگ رزوه‌ی راست‌گرد M8×1.25 با کلاس 6g روی ۶۰۰ شفت استیل ۳۰۴ آنیل‌شده را اعلام کنید. طول رزوه‌ی کامل ۲۰ میلی‌متر باشد. مدل STEP و نقشه‌ی PDF پیوست است.",
+      "آیا پخ ابتدای شفت در طول رزوه‌ی کامل حساب می‌شود؟ خیر، طول مفید را فقط برای بخشی تعیین کنید که دندانه‌های کامل دارد."
+    ],
+    [
+      "Thread pitch is the axial distance between successive crests. For a manual check, measure from the first to the eleventh crest and divide by ten.",
+      "Please quote rolling right-hand M8×1.25 threads to class 6g on 600 annealed 304 stainless shafts. Full thread length must be 20 mm. STEP model and PDF drawing attached.",
+      "Does the starting chamfer count towards full thread length? No. Specify usable length only where the thread profile is complete."
+    ],
+    [
+      "خطوة السنّ هي المسافة المحورية بين قمّتين متتاليتين. للقياس اليدوي قِس من القمّة الأولى إلى الحادية عشرة واقسم على عشرة.",
+      "أرجو تسعير درفلة سنّ يميني M8×1.25 بفئة 6g على 600 محور من الستانلس 304 الملدّن. الطول المطلوب للسنّ الكامل 20 مم. أرفقت نموذج STEP ورسم PDF.",
+      "هل تدخل شطفة بداية المحور في طول السنّ الكامل؟ لا. حدّد الطول المفيد للجزء الذي يكتمل فيه شكل السنّ فقط."
+    ]
+  ],
+  "wire-cut": [
+    [
+      "آفست سیم فاصله‌ی مسیر مرکز سیم از لبه‌ی نهایی قطعه است. مگر با هماهنگی قبلی، خط نهایی قطعه را بفرستید تا جبران عرض برش دوبار اعمال نشود.",
+      "لطفاً وایرکات ۱۲ صفحه‌ی فولاد ابزار D2 سخت‌کاری‌شده با ضخامت ۱۰ میلی‌متر را قیمت‌گذاری کنید. عرض شیار عبوری ۶±۰٫۰۲ میلی‌متر است. مسیر نهایی DXF و نقشه‌ی PDF شامل محل شروع پیوست است.",
+      "می‌توان با وایرکات حفره‌ی کف‌دار ساخت؟ برای حفره‌ی بسته با کف سالم معمولاً فرزکاری یا اسپارک قالبی را بررسی کنید، چون سیم باید از ضخامت قطعه بگذرد."
+    ],
+    [
+      "Wire offset is the distance from the wire centreline to the finished edge. Unless agreed otherwise, supply the finished outline so kerf compensation is applied only once.",
+      "Please quote wire EDM for 12 hardened D2 tool steel plates, 10 mm thick. The through slot must be 6 ± 0.02 mm wide. Finished DXF contour and PDF showing the start position attached.",
+      "Can wire EDM make a blind pocket? For a closed pocket with an intact floor, consider milling or sinker EDM because the wire needs to pass through the workpiece."
+    ],
+    [
+      "إزاحة السلك هي المسافة بين خط مركز السلك والحافة النهائية. أرسل الحدود النهائية للقطعة دون تعديل ما لم تتفق على غير ذلك، لتفادي تعويض عرض القطع مرتين.",
+      "أرجو تسعير الواير كت لعدد 12 صفيحة من فولاذ العدد D2 المقسّى بسماكة 10 مم. عرض الشقّ النافذ 6 ± 0.02 مم. أرفقت حدود القطع النهائية بصيغة DXF ورسم PDF يبيّن نقطة البداية.",
+      "هل يمكن عمل جيب مغلق القاع بالواير كت؟ ادرس التفريز أو التفريغ الكهربائي بالغمر لهذا الجيب لأن السلك يحتاج إلى المرور عبر كامل السماكة."
+    ]
+  ],
+  "injection-molding": [
+    [
+      "زاویه‌ی خروج شیب دیواره نسبت به جهت باز شدن قالب است. برای سطوح بافت‌دار پیش از نهایی کردن شیب، بافت و جهت خروج را مشخص کنید.",
+      "لطفاً ساخت قالب و تزریق ۵۰۰۰ درپوش ABS مشکی را جداگانه قیمت دهید. ضخامت اسمی دیواره ۲ میلی‌متر و قطر داخلی محل اتصال پس از سرد شدن ۳۰±۰٫۱۵ میلی‌متر است. STEP و PDF پیوست است.",
+      "آیا انقباض را به مدل قطعه اضافه کنم؟ معمولاً مدل با ابعاد نهایی قطعه ارسال می‌شود. جبران انقباض را طراح قالب بر اساس گرید پلیمر تعیین می‌کند."
+    ],
+    [
+      "Draft is the wall angle relative to the direction in which the mould opens. Identify texture and release direction before finalising draft on textured surfaces.",
+      "Please quote the mould separately from injection moulding 5,000 black ABS caps. Nominal wall thickness is 2 mm. The internal mating diameter after cooling must be 30 ± 0.15 mm. STEP and PDF attached.",
+      "Should I enlarge my part model for shrinkage? Normally send finished part dimensions. The tool designer determines shrinkage allowance based on resin grade."
+    ],
+    [
+      "زاوية السحب هي ميل الجدار بالنسبة لاتجاه فتح القالب. حدّد ملمس السطح واتجاه خروج القطعة قبل اعتماد الميل للأسطح المحبّبة.",
+      "أرجو تسعير القالب بشكل منفصل عن حقن 5000 غطاء من ABS الأسود. سماكة الجدار الاسمية 2 مم والقطر الداخلي عند موضع التركيب بعد التبريد 30 ± 0.15 مم. أرفقت STEP وPDF.",
+      "هل أكبر النموذج لتعويض الانكماش؟ عادةً ترسل النموذج بأبعاد القطعة النهائية ويحدّد مصمّم القالب تعويض الانكماش حسب درجة البوليمر."
+    ]
+  ],
+  "aluminium-extrusion": [
+    [
+      "جرم واحد طول وزن هر متر پروفیل است. برای برآورد اولیه، مساحت خالص مقطع بر حسب میلی‌متر مربع را در ۰٫۰۰۲۷ ضرب کنید تا جرم تقریبی هر متر بر حسب کیلوگرم به دست آید.",
+      "لطفاً هزینه‌ی قالب و تولید ۴۰۰ شاخه‌ی پروفیل آلومینیوم 6063-T5 به طول ۳ متر را جداگانه اعلام کنید. عرض شیار اتصال پس از آنودایز باید ۸±۰٫۲ میلی‌متر باشد. مقطع DXF و نقشه‌ی PDF پیوست است.",
+      "آیا باید سطح داخل حفره‌ها را در مساحت مقطع حساب کنم؟ خیر، برای برآورد جرم فقط مساحت فلز را حساب کنید و فضای خالی را کم کنید."
+    ],
+    [
+      "Linear mass is the mass of one metre of profile. Multiply net section area in square millimetres by 0.0027 for an approximate value in kilograms per metre.",
+      "Please quote the die separately from production of 400 aluminium 6063-T5 extrusions, each 3 m long. The mating slot must measure 8 ± 0.2 mm wide after anodizing. DXF cross section and PDF drawing attached.",
+      "Should hollow spaces count towards section area? No. For mass estimates, subtract voids and use only the area occupied by metal."
+    ],
+    [
+      "كتلة المتر الطولي هي كتلة متر واحد من المقطع. اضرب مساحة المعدن الصافية بالملّيمتر المربع في 0.0027 لتقدير الكتلة بالكيلوغرام لكل متر.",
+      "أرجو تسعير القالب بشكل منفصل عن بثق 400 قضيب ألمنيوم 6063-T5 بطول 3 أمتار لكل منها. عرض مجرى التثبيت بعد الأنودة 8 ± 0.2 مم. أرفقت المقطع بصيغة DXF ورسم PDF.",
+      "هل تدخل الفراغات في مساحة المقطع؟ لا. لتقدير الكتلة اطرح مساحة التجاويف واحسب فقط المساحة التي يشغلها المعدن."
+    ]
+  ]
+}

@@ -7,13 +7,14 @@ from pathlib import Path
 from common import SITE
 from gallery_v31 import GROUPS, gallery
 from directory_v33 import card
+import ordering_v34 as orders
 from markets_v1 import prefix, langs, slugs
 
 GEAR = 'gear-manufacturing'
 ONLINE = {'fdm-printing':'fdm','resin-printing':'resin','cnc-machining':'cnc',
           'laser-metal':'laser-metal','laser-nonmetal':'laser-nonmetal','bending':'bending'}
 ORDERS = {**ONLINE, '3-axis-cnc':'cnc','4-axis-cnc':'cnc','price-estimator':'fdm',
-          'laser-metal':'laser','laser-nonmetal':'laser'}
+          'laser-metal':'laser','laser-nonmetal':'laser','bending':'laser'}
 KHK = 'https://khkgears.net/new/gear_knowledge/gear_technical_reference/calculation_gear_dimensions.html'
 
 
@@ -90,16 +91,29 @@ def generate(pages, written, write):
             doc = re.sub(r'(<li(?: class="menu-item")?><a href="[^"]*wire-cut/"[^>]*>[^<]+</a></li>)',
                          lambda m:m[1]+f'<li class="menu-item">{link}</li>',doc)
             extra = ''
+            if path in ('', 'services', 'industrial'):
+                more = t('توضیحات بیشتر','More details','تفاصيل إضافية')
+                doc = re.sub(r'(<div class="feature-text">\s*)((?:<p>[^\n]*?</p>)+)(\s*<div class="hfs-dg">)',lambda m:m[1]+f'<details class="more34"><summary>{more}</summary>{m[2]}</details>'+m[3],doc,flags=re.S)
+            if path=='portfolio':
+                doc=doc.replace('</section>', '</section>'+orders.shortcuts(i),1)
+            if path=='guides':
+                doc=doc.replace('</head>',f'<script defer src="{asset}ordering-v34.js"></script></head>')
             if path in ('','industrial'):
                 extra = f'<h2>{link}</h2><p>{batch}</p>'
             if path in ('guides','industrial','services',''):
-                listing = "".join(card(k, root+route(k), local[k][0]) for k in keys)
-                extra += f'<h2>{directory}</h2><div class="directory33">{listing}</div>' if path=='guides' else f'<a href="{root}guides/#technical">{directory}</a>'
+                listing = "".join(orders.row(k, card(k, root+route(k), local[k][0])) for k in keys)
+                extra += f'<h2>{directory}</h2>{orders.file_help(i)}{orders.filters(i)}<div class="directory33">{listing}</div>' if path=='guides' else f'<a href="{root}guides/#technical">{directory}</a>'
             if path=='services':
                 for key, anchor in ONLINE.items():
-                    doc = re.sub(f'(<article class="svc-detail" id="{anchor}">.*?)</article>',
-                        lambda m:m[1]+f'<a class="techlink3" href="../{route(key)}">{local[key][1]}</a></article>',doc,flags=re.S)
+                    def compact(m):
+                        more = t('کاربرد و جزئیات فنی','Applications and details','الاستخدامات والتفاصيل')
+                        guide = t('راهنمای سفارش و نمونه‌ی استعلام','Ordering guide and sample enquiry','دليل الطلب ونموذج الاستفسار')
+                        return (m[1]+f'<p>{local[key][4]}</p><details class="more34"><summary>{more}</summary>{m[2]}</details>'
+                                +m[3]+f'<a class="techlink3" href="../{route(key)}">{guide}</a></div></article>')
+                    doc = re.sub(f'(<article class="svc-detail" id="{anchor}">.*?</h3>)(.*?)(<div class="svc-specs">.*?)</div>\\s*</article>',compact,doc,flags=re.S)
             if path in local:
+                shortcut = t('فایل لازم و نمونه‌ی استعلام','Files and sample enquiry','الملفات ونموذج الطلب')
+                doc = re.sub(r'(<div class="hfs-hero-btns">.*?</div>)',lambda m:m[1]+f'<a class="shortcut34" href="../{route(path)}#files">{shortcut}</a>',doc,count=1,flags=re.S)
                 extra = f'<h2>{directory}</h2><p>{local[path][4]}</p><a href="../{route(path)}">{local[path][1]}</a>'
             if path in ('tekeyab','3-axis-cnc'):
                 extra += workshop(path, asset)
@@ -119,6 +133,8 @@ def generate(pages, written, write):
             urls.append(url)
             before, nav = head.split('</head>')
             before = before.replace('/industrial/', '/'+slug)
+            asset_root = ('../../' if i else '../')+'assets/'
+            before += f'<script defer src="{asset_root}ordering-v34.js"></script>'
             before = re.sub('<title>.*?</title>',f'<title>{title} | HyperFab</title>',before)
             before = re.sub(r'<meta (?:name|property)="(?:keywords|og:image[^"]*|twitter:image)"[^>]*>', '', before)
             for field,value in [('description',desc),('og:description',desc),('og:title',title)]:
@@ -136,6 +152,8 @@ def generate(pages, written, write):
                 lambda m:'<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False)+'</script>',before,flags=re.S)
             nav = re.sub('<a class="icon-btn lang-btn"[^>]*>',lambda m:m[0].replace('industrial/',slug),nav).replace(' aria-current="page"','')
             actions = '<div class="techactions3">'
+            if key=='tekeyab':
+                actions += '<a href="https://hyperfab.ir/tekeyab/">'+t('درخواست متریال','Request material','طلب مواد')+'</a>'
             if key in ORDERS:
                 actions += f'<a href="https://hyperfab.ir/order/?m={ORDERS[key]}">'+t('قیمت و سفارش آنلاین','Online quote and order','التسعير والطلب أونلاين')+'</a>'
             for href,label in [('https://t.me/HyperfabAdmin',t('تلگرام','Telegram','تليگرام')),('https://wa.me/989962233898',t('واتساپ','WhatsApp','واتساب')),('mailto:info@hyperfab.ir',t('ایمیل','Email','البريد الإلكتروني'))]:
@@ -145,16 +163,17 @@ def generate(pages, written, write):
             if key==GEAR:
                 body += f'<p><strong>{batch}</strong></p>'
             body += actions
+            body += '<table id="files"><caption>'+t('چک‌لیست پیش از سفارش','Pre-order checklist','قبل إرسال الطلب')+'</caption><tbody>'
+            for label,value in [(t('فایل و نقشه','Files and drawing','الملفات والرسم'),drawing),(t('پارامترهای مهم','Key parameters','المواصفات المهمة'),params),(t('پیشگیری از خطا','Preventing errors','تفادي الأخطاء'),risk)]:
+                body += f'<tr><th scope="row">{label}</th><td>{value}</td></tr>'
+            body += '</tbody></table><h2>'+t('مثال کاربردی','Worked example','مثال تطبيقي')+f'</h2><p>{example}</p>'
+            body += orders.brief(key, i, faq)
             if key==GEAR:
                 body += gear_body(t).replace('../assets/',asset_root)
             if key in ('tekeyab','3-axis-cnc','cnc-machining','cnc-turning'):
                 body += workshop(key, ('../../' if i else '../')+'assets/')
             if key in GROUPS:
                 body += gallery(key, ("../../" if i else "../")+"assets/", i)
-            body += '<table><caption>'+t('چک‌لیست پیش از سفارش','Pre-order checklist','قبل إرسال الطلب')+'</caption><tbody>'
-            for label,value in [(t('پارامترهای مهم','Key parameters','المواصفات المهمة'),params),(t('فایل و نقشه','Files and drawing','الملفات والرسم'),drawing),(t('پیشگیری از خطا','Preventing errors','تفادي الأخطاء'),risk)]:
-                body += f'<tr><th scope="row">{label}</th><td>{value}</td></tr>'
-            body += '</tbody></table><h2>'+t('مثال کاربردی','Worked example','مثال تطبيقي')+f'</h2><p>{example}</p>'
-            body += '<h2>'+t('پرسش رایج','Common question','سؤال شائع')+f'</h2><p>{faq}</p>'+actions+'</article>'
+            body += actions+'</article>'
             write(pre[1:]+slug+'index.html',before+'</head>'+nav+'<main id="main">'+body+'</main>'+tail)
     return urls

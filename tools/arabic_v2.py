@@ -24,6 +24,8 @@ def generate(pages,written,write,market):
     for f in sorted(catalog.glob('ar_*_v2.json')):
         translations.update(json.loads(f.read_text()))
     translations.update({en: ar for _, en, ar in LABELS.values() if en not in translations})
+    from ordering_v34 import PORTFOLIO
+    translations.update({en: ar for _, fa, en, ar in PORTFOLIO})
     for _, fa, en, ar in ITEMS:
         for source, target in zip(en, ar):
             translations.setdefault(source, target)

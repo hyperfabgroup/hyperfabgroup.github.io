@@ -1,0 +1,121 @@
+{
+  "fdm-printing": [
+    [
+      "لقی مونتاژ اختلاف اندازه‌ی دو قطعه در محل اتصال است. برای جفت شدن قطعات چاپی، لقی را روی نمونه‌ی کوچک بیازمایید.",
+      "لطفاً قیمت و زمان چاپ ۱۲ قاب از PETG مشکی را اعلام کنید. فایل‌های case.3mf و fit.pdf با واحد میلی‌متر پیوست‌اند. عرض شیار عبور کابل پس از چاپ حداقل ۸ میلی‌متر باشد. قیمت یک نمونه را هم جداگانه بفرستید.",
+      "اگر فایل خیلی کوچک نمایش داده شد چه کنم؟ یک اندازه‌ی معلوم را با پیش‌نمایش مقایسه کنید. اگر اختلاف ۲۵٫۴ برابر است، واحد اینچ و میلی‌متر را هنگام خروجی گرفتن بررسی کنید."
+    ],
+    [
+      "Assembly clearance is the gap between mating features. Print a small test joint before committing to the fit of a whole batch.",
+      "Please quote price and lead time for 12 black PETG enclosures. Attached case.3mf and fit.pdf use millimetres. The cable slot must be at least 8 mm wide after printing. Please quote one trial print separately.",
+      "Why does my model look tiny? Compare a known dimension with the preview. A factor of 25.4 suggests an inch-to-millimetre mismatch in the export settings."
+    ],
+    [
+      "خلوص التركيب هو الفراغ بين سطحَي قطعتين متداخلتين. اطبع عيّنة صغيرة من الوصلة لتجربة الخلوص قبل طلب الدفعة.",
+      "أريد سعر ومدة طباعة 12 غلافاً من PETG الأسود. أرفقت case.3mf وfit.pdf والأبعاد بالمليمتر. المطلوب عرض فتحة الكابل 8 مم على الأقل بعد الطباعة. أرجو تحديد سعر عيّنة واحدة بشكل منفصل.",
+      "ليش يظهر النموذج صغير جداً؟ قارن بُعداً معروفاً بالمعاينة. إذا كان الفرق بمعامل 25.4 فراجع اختيار الإنش والمليمتر عند تصدير الملف."
+    ]
+  ],
+  "resin-printing": [
+    [
+      "اثر ساپورت همان رد جدا شدن پایه‌ی موقت از سطح است. وجه نمایشی را در تصویر علامت بزنید تا محل تماس پایه‌ها بررسی شود.",
+      "لطفاً برای ۲۰ پلاک از رزین استاندارد خاکستری قیمت و زمان بدهید. فایل‌های badge.stl و face.pdf بر حسب میلی‌متر هستند. عرض پلاک ۳۵ میلی‌متر است. حروف برجسته‌ی ۰٫۴ میلی‌متری خوانا باشند و روی نمای جلو جای پایه نماند.",
+      "آیا شفاف بودن رزین برای دیدن نوشته‌ی پشت قطعه کافی است؟ خیر، بافت سطح هم روی وضوح اثر دارد. فاصله‌ی نوشته و کیفیت دید موردنیاز را مشخص و نمونه‌ی نهایی را بررسی کنید."
+    ],
+    [
+      "Support marks are small traces left when temporary supports come off. Flag the display face so the shop can review contact locations.",
+      "Please quote 20 badges in standard grey resin and advise lead time. Attached badge.stl and face.pdf use millimetres. Each badge is 35 mm wide. The 0.4 mm raised lettering must remain legible, with no support marks on the front.",
+      "Will clear resin let me read text behind a part? Surface texture also affects clarity. Specify the viewing distance and check a finished sample with the actual text."
+    ],
+    [
+      "آثار الدعامات علامات تبقى بعد إزالة المساند المؤقتة. حدّد الوجه الظاهر على الصورة لمراجعة مواقع التلامس.",
+      "أرجو تحديد السعر والمدة لطباعة 20 شارة بالراتنج القياسي الرمادي. أرفقت badge.stl وface.pdf بالمليمتر. عرض الشارة 35 مم. المطلوب وضوح الحروف البارزة بارتفاع 0.4 مم وخلوّ الوجه الأمامي من آثار الدعامات.",
+      "هل يكفي الراتنج الشفاف لقراءة كتابة خلف القطعة؟ يؤثّر ملمس السطح أيضاً في الوضوح. اذكر مسافة القراءة وجرّب النص الفعلي خلف عيّنة بعد التشطيب."
+    ]
+  ],
+  "3-axis-cnc": [
+    [
+      "سطح مبنا مرجع اندازه‌گیری سایر ویژگی‌هاست. فاصله‌ی سوراخ‌ها را از همان لبه‌هایی تعیین کنید که هنگام مونتاژ به قطعه‌ی مقابل تکیه می‌کنند.",
+      "لطفاً هزینه و زمان فرز سه‌محور ۱۵ صفحه از آلومینیوم 6061-T6 را اعلام کنید. فایل‌های plate.step و plate.pdf با واحد میلی‌متر پیوست‌اند. ابعاد نهایی ۱۲۰ × ۸۰ × ۱۲ میلی‌متر و فاصله‌ی مرکز دو سوراخ نصب ۹۰ ± ۰٫۰۵ میلی‌متر باشد.",
+      "برای سفارش سوراخ رزوه‌دار، قطر را بنویسم کافی است؟ نوع رزوه، گام و عمق مفید را بنویسید. در سوراخ کور، عمق مته را جدا از عمق رزوه مشخص کنید."
+    ],
+    [
+      "A datum is a measurement reference. Locate holes from the edges that actually seat against the mating part during assembly.",
+      "Please quote price and lead time for three-axis milling of 15 plates in 6061-T6 aluminium. Attached plate.step and plate.pdf use millimetres. Finished size is 120 × 80 × 12 mm. The two mounting holes must be 90 ± 0.05 mm apart, centre to centre.",
+      "Is the diameter enough for a threaded hole? Specify thread designation, pitch and usable thread depth. For a blind hole, state drilling depth separately."
+    ],
+    [
+      "السطح المرجعي هو أساس قياس مواضع التفاصيل. حدّد مواقع الثقوب من الحواف التي تستند فعلياً إلى القطعة المقابلة عند التركيب.",
+      "أرجو تسعير تفريز 15 لوحاً من ألمنيوم 6061-T6 بثلاثة محاور وتحديد مدة التنفيذ. أرفقت plate.step وplate.pdf بالمليمتر. الأبعاد النهائية 120 × 80 × 12 مم والمسافة بين مركزَي ثقبَي التثبيت 90 ± 0.05 مم.",
+      "هل يكفي قطر الثقب الملولب؟ اذكر نوع القلاووظ وخطوة السن والعمق المفيد. إذا كان الثقب غير نافذ فحدّد عمق الحفر منفصلاً عن عمق القلاووظ."
+    ]
+  ],
+  "4-axis-cnc": [
+    [
+      "در تقسیم زاویه‌ای، قطعه بین دو موقعیت می‌چرخد و هنگام برش ثابت می‌ماند. برای هر موقعیت، زاویه را از یک مبدأ مشترک بدهید.",
+      "لطفاً قیمت و زمان ساخت ۴۰ بوش برنجی CW614N با فرز چهارمحور را اعلام کنید. فایل‌های sleeve.step و sleeve.pdf بر حسب میلی‌متر پیوست‌اند. سه سوراخ شعاعی با قطر ۲ میلی‌متر در زاویه‌های صفر، ۱۲۰ و ۲۴۰ درجه از مبنای نقشه تا حفره‌ی مرکزی باز شوند.",
+      "چطور مشخص کنم سوراخ به دیواره‌ی مقابل نرسد؟ روی نمای برش، محل پایان سوراخ را نشان دهید و بنویسید فقط از یک دیواره عبور کند."
+    ],
+    [
+      "Indexed machining rotates the part between positions and holds it still while cutting. Give each angle from a common zero.",
+      "Please quote price and lead time for four-axis machining of 40 CW614N brass sleeves. Attached sleeve.step and sleeve.pdf use millimetres. Three radial holes, each 2 mm in diameter, must open into the central bore at 0, 120 and 240 degrees from the marked datum.",
+      "How do I keep a hole from reaching the opposite wall? Show its endpoint in a section view and specify drilling through one wall only."
+    ],
+    [
+      "في التفريز بالتقسيم الزاوي تدور القطعة بين المواقع وتثبت وقت القطع. حدّد جميع الزوايا من نقطة صفر واحدة.",
+      "أرجو تسعير تشغيل 40 جلبة براص CW614N بأربعة محاور وتحديد المدة. أرفقت sleeve.step وsleeve.pdf بالمليمتر. المطلوب ثلاثة ثقوب شعاعية قطر كل منها 2 مم تصل إلى التجويف المركزي عند زوايا 0 و120 و240 درجة من المرجع المبيّن بالرسم.",
+      "شلون أوضّح أن الثقب ما يوصل للجدار المقابل؟ بيّن نهاية الثقب في مقطع بالرسم واكتب أن الحفر يخترق جداراً واحداً فقط."
+    ]
+  ],
+  "laser-metal": [
+    [
+      "نقطه‌ی نفوذ جایی است که پرتو برای شروع یک مسیر ورق را سوراخ می‌کند. هنگام مقایسه‌ی طرح‌ها علاوه بر طول برش، تعداد مسیرهای مستقل را هم بسنجید.",
+      "لطفاً برای برش لیزر ۲۵ پنل از ورق استیل 304 با ضخامت ۲ میلی‌متر قیمت و زمان بدهید. فایل‌های panel.dxf با مقیاس ۱:۱ و panel.pdf بر حسب میلی‌متر هستند. چهار سوراخ نصب به قطر ۶٫۵ میلی‌متر در هر پنل طبق نقشه برش بخورد.",
+      "برای ۲۵ عدد، طرح را ۲۵ بار در فایل تکرار کنم؟ معمولاً یک طرح کامل و تعداد در فرم کافی است. اگر راستای خش ورق مهم است، آن را با پیکان روی نقشه‌ی مرجع مشخص کنید."
+    ],
+    [
+      "A pierce is where the beam first penetrates the sheet to begin a contour. Compare independent contour counts as well as cut length.",
+      "Please quote price and lead time for laser cutting 25 panels from 2 mm thick 304 stainless steel. Attached panel.dxf at 1:1 and panel.pdf use millimetres. Each panel needs four 6.5 mm diameter mounting holes at the drawing positions.",
+      "Should I duplicate the drawing 25 times? Usually one part outline and a quantity in the form are enough. Mark any required brushed grain direction on the reference drawing."
+    ],
+    [
+      "نقطة الاختراق هي الموضع الذي ينفذ فيه الشعاع عبر الصفيحة لبدء مسار. قارن عدد المسارات المستقلّة إلى جانب طول القص.",
+      "أرجو تحديد السعر والمدة لقص 25 لوحة بالليزر من ستانلس ستيل 304 بسماكة 2 مم. أرفقت panel.dxf بمقياس 1:1 وpanel.pdf بالمليمتر. المطلوب أربعة ثقوب تثبيت بقطر 6.5 مم في كل لوحة حسب المواقع في الرسم.",
+      "أكرّر الرسم 25 مرة؟ يكفي عادةً رسم قطعة واحدة وذكر العدد في الاستمارة. إذا كان اتجاه خطوط التشطيب مهمّاً فحدّده بسهم على الرسم المرجعي."
+    ]
+  ],
+  "laser-nonmetal": [
+    [
+      "حک سطحی بخشی از سطح را به شکل یک ناحیه‌ی پُر تغییر می‌دهد. اگر فقط دور نوشته را می‌خواهید، مسیر حک خطی را جدا کنید.",
+      "لطفاً قیمت و زمان برش و حک ۳۰ پلاک پلکسی شفاف ۳ میلی‌متری را اعلام کنید. فایل‌های sign.dxf با مقیاس ۱:۱ و sign.pdf به میلی‌متر پیوست‌اند. ابعاد ۹۰ × ۴۰ میلی‌متر باشد و نوشته‌ی حک‌شده از پشت، از سمت جلو درست خوانده شود.",
+      "آیا نوشته‌ی پشت پلکسی را خودم آینه کنم؟ در پیش‌نمایش، جهت خواندن از جلو را نشان دهید و مشخص کنید فایل را آینه کرده‌اید یا نه تا دوبار برعکس نشود."
+    ],
+    [
+      "Area engraving fills a region on the surface. If you want only the outlines of letters, identify them as line engraving.",
+      "Please quote price and lead time for cutting and engraving 30 signs in 3 mm clear acrylic. Attached sign.dxf at 1:1 and sign.pdf use millimetres. Finished size is 90 × 40 mm. Rear engraving must read correctly from the front.",
+      "Should I mirror the lettering myself? Include a front-view proof and state whether the artwork is already mirrored so it is reversed only once."
+    ],
+    [
+      "الحفر السطحي يغطّي مساحة كاملة من الشكل. إذا أردت حدود الحروف فقط فضعها في طبقة الحفر الخطّي.",
+      "أرجو تحديد كلفة ومدة قص وحفر 30 لافتة من الأكريليك الشفاف بسماكة 3 مم. أرفقت sign.dxf بمقياس 1:1 وsign.pdf بالمليمتر. المقاس النهائي 90 × 40 مم. أريد الحفر على الخلف والكتابة مقروءة بالاتجاه الصحيح من الأمام.",
+      "هل أعكس الكتابة بنفسي للحفر الخلفي؟ أرسل معاينة من الأمام واذكر إن كنت عكست التصميم حتى لا ينعكس مرّتين."
+    ]
+  ],
+  "bending": [
+    [
+      "زاویه‌ی داخلی، زاویه‌ی بین دو بال پس از آزاد شدن قطعه است. آن را در نمای جانبی با کمان مشخص کنید تا با زاویه‌ی چرخش بال اشتباه نشود.",
+      "لطفاً قیمت و زمان برش و خم ۲۰ براکت از ورق فولادی ST37 با ضخامت ۲ میلی‌متر را اعلام کنید. فایل‌های bracket.dxf با مقیاس ۱:۱ و bracket.pdf بر حسب میلی‌متر پیوست‌اند. زاویه‌ی داخلی نهایی ۹۰ ± ۱ درجه و طول بیرونی بال کوتاه ۴۰ میلی‌متر باشد.",
+      "اگر مدل سه‌بعدی و گسترده با هم نخوانند چه کنم؟ ابعاد نهاییِ مبنای پذیرش را روی نقشه مشخص کنید و پیش از برش، بازبینی گسترده را بخواهید."
+    ],
+    [
+      "The inside angle is the angle between the flanges after release. Mark it with an arc in side view to distinguish it from the bend rotation.",
+      "Please quote price and lead time for cutting and bending 20 brackets from 2 mm ST37 steel sheet. Attached bracket.dxf at 1:1 and bracket.pdf use millimetres. Finished inside angle must be 90 ± 1 degrees and the short flange must measure 40 mm outside.",
+      "What if my flat drawing and folded model disagree? Mark the finished acceptance dimensions on the drawing and request a flat pattern review before cutting."
+    ],
+    [
+      "الزاوية الداخلية هي الزاوية بين الجناحين بعد رفع الضغط. ضع قوساً عليها في المسقط الجانبي لتمييزها عن مقدار دوران الجناح.",
+      "أرجو تسعير قص وثني 20 حاملاً من صفيحة فولاذ ST37 بسماكة 2 مم وتحديد المدة. أرفقت bracket.dxf بمقياس 1:1 وbracket.pdf بالمليمتر. الزاوية الداخلية النهائية 90 ± 1 درجة وطول الجناح القصير من الخارج 40 مم.",
+      "ماذا أفعل إذا اختلف الرسم المفرود عن النموذج المثني؟ حدّد الأبعاد النهائية المعتمدة للقبول في الرسم واطلب مراجعة الفرد قبل القص."
+    ]
+  ]
+}

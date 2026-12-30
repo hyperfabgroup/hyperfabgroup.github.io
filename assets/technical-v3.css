@@ -54,3 +54,36 @@
  .main-nav .hf-sub-toggle::after{inset-inline-start:0;inset-inline-end:auto}
  .main-nav .sub-menu{grid-column:1/-1}
 }
+
+/* Ordering and project navigation v3.4 */
+main :is(#projects,#works,#videos,#milling,#inspection,#files){scroll-margin-top:100px}
+.photos31>h3{grid-column:1/-1;margin:16px 0 0;border-inline-start:4px solid var(--accent);padding-inline-start:12px}
+.filters34:not([hidden]),.shortcuts34{display:flex;gap:8px;flex-wrap:wrap;margin-block:16px 22px}
+.shortcuts34{justify-content:center}
+.filters34 button,.shortcuts34 a,.brief34 button{font:inherit;line-height:1.6;font-weight:600;font-size:14px;color:#25354c;background:#f2f5fa;border:1px solid #d8e1ec;padding:7px 14px;border-radius:20px;cursor:pointer}
+.filters34 button[aria-pressed=true],.brief34 button,.shortcuts34 a:hover{background:#1c293e;border-color:#1c293e;color:white}
+.filters34 button:hover,.brief34 button:hover{border-color:var(--accent)}
+.directory33 [hidden]{display:none}
+.shortcut34{display:inline-block;color:white;margin-block-start:14px;font-weight:600;text-decoration:underline;text-underline-offset:5px}
+.tech3 .brief34{background:#f2f6fb;padding:18px 22px;border-inline-start:4px solid var(--accent);border-radius:12px;margin-block:24px}
+.tech3 .brief34 h2{margin:0;font-size:1.18rem}
+.brief34 p{margin:10px 0;user-select:all}
+.brief34 small{display:block;color:#495b72}
+.brief34 button{margin-top:12px}
+.term34{margin-block:20px}
+.more34,.questions34 details{border-block:1px solid #dbe3ed;padding-block:10px;margin-block:12px}
+.questions34 details+details{border-top:0;margin-top:-12px}
+.more34 summary,.questions34 summary{font-weight:650;cursor:pointer;color:#243654;text-align:start}
+.more34[open] summary,.questions34[open] summary{margin-bottom:10px}
+.more34 p,.questions34 p{line-height:2;margin:0 0 12px;color:#465369}
+html[dir] main :is(.prose,.answer-card,.guide-sec,.hfs-dg-item,.svc-detail-body,.feature-text,.tech3,.hfs-faq) p{line-height:2;text-align:justify;text-align-last:start;overflow-wrap:anywhere}
+html[dir] main :is(.prose,.guide-sec,.answer-card,.feature-text,.more34) p+p{margin-top:.85em}
+html[dir] main :is(figcaption,caption) p{text-align:center;text-align-last:center}
+html[dir] main :is(td,th) p{text-align:start;text-align-last:start}
+html[dir] main :is(h1,h2,h3,h4){text-wrap:balance}
+@media(max-width:640px){.filters34 button,.shortcuts34 a{font-size:13px;padding:7px 10px}.tech3 .brief34{padding:14px}.tech3 .brief34 button{min-height:44px}}
+.files34 dl{display:grid;grid-template-columns:auto minmax(0,1fr);margin:12px auto;gap:12px 20px;align-items:baseline}
+.files34 dd{margin:0;line-height:2;text-align:justify;text-align-last:start}
+.files34 dt{font-weight:700}
+@media(max-width:600px){.files34 dl{display:block}.files34 dt{margin-block-start:12px}}
+#services .proc-card p{text-align:justify;text-align-last:start}
