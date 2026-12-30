@@ -35,6 +35,8 @@ from stock import MEDIA, PAGE_TOPICS  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 import markets_v1 as market
 import arabic_v2 as arabic
+import portfolio_v35 as showcase
+showcase.configure(HUBS, NAV_LABELS)
 TODAY = date.today().isoformat()
 ORG_ID = MAIN + '/#organization'
 # شماره‌ها در پیوند tel: به قالب E.164 و بدون جداکننده
@@ -290,7 +292,8 @@ def nav_items(c):
     portfolio_menu = [(None, entry[1 + int(c['lang']=='en')], 'portfolio/' + ('#'+entry[0] if entry[0] else '')) for entry in PORTFOLIO]
     items = [('home', L['home'], '', []), ('services', L['services'], 'services/', online),
              ('industrial', L['industrial'], 'industrial/', industrial), ('tools', L['tools'], 'price-estimator/', tools),
-             ('portfolio', L['portfolio'], 'portfolio/', portfolio_menu), ('about', L['about'], 'about/', []),
+             ('portfolio', L['portfolio'], 'portfolio/', portfolio_menu),
+             ('video-blog', showcase.COPY['video-blog']['crumb'][int(c['lang']=='en')], 'video-blog/', []), ('about', L['about'], 'about/', []),
              ('contact', L['contact'], 'contact/', [])]
     if c.get('guides'):
         # راهنماها بعد از «ابزارها»؛ زیرمنو تا ۸ راهنمای تازه‌تر را نشان می‌دهد
@@ -551,9 +554,9 @@ def works_block(c, depth):
     return cards
 
 
-def videos_block(c, depth):
+def videos_block(c, depth, clips):
     out = ''
-    for code, cover, fa, en in VIDEOS:
+    for code, cover, fa, en in clips:
         t, d = fa if c['lang'] == 'fa' else en
         out += (f'<a class="vid-card" href="{video_url(code)}" target="_blank" rel="noopener">'
                 f'{img(depth, "assets/img/videos/" + cover + ".webp", t)}'
@@ -701,9 +704,17 @@ def sec_works(c, depth, limit=None, alt=' section-alt'):
                       + f'<div class="works-grid">{cards}</div>' + btn)
 
 
-def sec_videos(c, depth, alt=''):
-    return sec_simple('videos', alt, hfs_head('VIDEOS', e(c['videos_title']), e(c['videos_sub']))
-                      + f'<div class="vid-grid">{videos_block(c, depth)}</div>')
+def sec_videos(c, depth):
+    groups = [('videos', ('order-guide','print-price','tekeyab')), ('colour', ('multicolor-1','multicolor-2')),
+              ('ideas', ('gripper','dragon','dino-battle'))]
+    lookup = {v[1]:v for v in VIDEOS}
+    assert set(lookup)=={cover for _,covers in groups for cover in covers}
+    body = ''
+    for (anchor, covers), labels in zip(groups, showcase.VIDEO_LABELS):
+        title = labels[int(c['lang']=='en')]
+        cards = videos_block(c, depth, [lookup[k] for k in covers])
+        body += sec_simple(anchor, ' vb35', f'<h2>{title}</h2><div class="vid-grid">{cards}</div>')
+    return body
 
 
 def sec_about(c, depth, prefix=''):
@@ -863,8 +874,15 @@ def page_hub(c, key, hb):
         body += industrial_quote(c, depth, hb) + sec_industrial(c, depth, on_hub=True) + feature(c, depth, ind, '../') + sec_why(c) \
             + hub_guides(c, depth, key) + cta_block(hb['cta_h'], hb['cta_p'], c['punching']['cta_btns'])
     elif key == 'portfolio':
-        body += sec_projects(c, depth) + sec_works(c, depth, alt=' section-alt' if c.get('projects') else '') \
-            + sec_videos(c, depth, alt='' if c.get('projects') else ' section-alt') + home_cta(c)
+        from ordering_v34 import PORTFOLIO
+        labels = {entry[0]:entry[int(c['lang']=='en')+1] for entry in PORTFOLIO}
+        body += '<div class="wrap pf35">'
+        body += '<!--workshop-milling-->'
+        body += f'<section id="works" class="pf-section"><h2>{labels["works"]}</h2><div class="works-grid">{works_block(c, depth)}</div></section>'
+        body += f'<section id="projects" class="pf-section"><h2>{labels["projects"]}</h2>{project_cards(c, depth)}</section>'
+        body += '<!--workshop-inspection--></div>' + home_cta(c)
+    elif key == 'video-blog':
+        body += sec_videos(c, depth)
     elif key == 'about':
         body += sec_about(c, depth, '../') + sec_why(c, ' section-alt') + sec_how(c, '') + sec_academy(c) + home_cta(c)
     elif key == 'contact':
@@ -898,6 +916,8 @@ def hub_schema(c, key, hb, p):
         items = [(c[k]['hero']['crumb'], SITE + c['page_' + k]['path']) for k in INDUSTRIAL_KEYS]
     elif key == 'guides':
         items = [(g['title'], SITE + c['home_path'] + 'guides/' + g['slug'] + '/') for g in c['guides']]
+    elif key == 'video-blog':
+        items = [((fa if c['lang']=='fa' else en)[0],video_url(code)) for code,cover,fa,en in VIDEOS]
     elif key == 'portfolio':
         items = [(pr['title'], SITE + c['home_path'] + 'portfolio/' + pr['slug'] + '/') for pr in c.get('projects', [])]
     else:
@@ -1921,7 +1941,7 @@ def llms_index(fa, en, fa_projects=(), en_projects=()):
     if en_projects:
         fa_by = {x['slug']: x for x in fa_projects}
         lines = [f'- [Portfolio]({SITE}/en/portfolio/) ([Persian]({SITE}/portfolio/)): real HyperFab work, '
-                 'with photos and workshop videos']
+                 'with industrial projects, machining photos and material inspection']
         for x in en_projects:
             fx = fa_by.get(x['slug'])
             persian = f' ([Persian: {text(fx["title"])}]({SITE}/portfolio/{x["slug"]}/))' if fx else ''

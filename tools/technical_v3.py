@@ -95,7 +95,11 @@ def generate(pages, written, write):
                 more = t('توضیحات بیشتر','More details','تفاصيل إضافية')
                 doc = re.sub(r'(<div class="feature-text">\s*)((?:<p>[^\n]*?</p>)+)(\s*<div class="hfs-dg">)',lambda m:m[1]+f'<details class="more34"><summary>{more}</summary>{m[2]}</details>'+m[3],doc,flags=re.S)
             if path=='portfolio':
+                from portfolio_v35 import collection
                 doc=doc.replace('</section>', '</section>'+orders.shortcuts(i),1)
+                for group, section in collection(i,asset).items():
+                    doc=doc.replace(f'<!--workshop-{group}-->',section)
+                doc=doc.replace('</head>',f'<script defer src="{asset}portfolio-v35.js"></script></head>')
             if path=='guides':
                 doc=doc.replace('</head>',f'<script defer src="{asset}ordering-v34.js"></script></head>')
             if path in ('','industrial'):
@@ -117,7 +121,7 @@ def generate(pages, written, write):
                 extra = f'<h2>{directory}</h2><p>{local[path][4]}</p><a href="../{route(path)}">{local[path][1]}</a>'
             if path in ('tekeyab','3-axis-cnc'):
                 extra += workshop(path, asset)
-            if path in GROUPS:
+            if path in GROUPS and path!='portfolio':
                 extra += gallery(path, asset, i)
             if extra:
                 block = f'<section class="wrap tech3" id="technical">{extra}</section>'

@@ -5,7 +5,6 @@ from pathlib import Path
 
 PORTFOLIO = [
  ('','همه‌ی نمونه‌کارها','All projects','كل الأعمال'),
- ('videos','ویدیوهای چاپ و سفارش','3D printing & ordering','فيديوهات الطباعة والطلب'),
  ('milling','فرزکاری CNC','CNC milling projects','مشاريع التفريز'),
  ('works','تراش و قطعات دقیق','Turning & precision parts','الخراطة والقطع الدقيقة'),
  ('projects','ساخت فریم فلزی','Metal frame fabrication','تصنيع الهياكل المعدنية'),

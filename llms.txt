@@ -89,7 +89,7 @@ Key facts:
 
 ## Projects
 
-- [Portfolio](https://hyperfabgroup.github.io/en/portfolio/) ([Persian](https://hyperfabgroup.github.io/portfolio/)): real HyperFab work, with photos and workshop videos
+- [Portfolio](https://hyperfabgroup.github.io/en/portfolio/) ([Persian](https://hyperfabgroup.github.io/portfolio/)): real HyperFab work, with industrial projects, machining photos and material inspection
 - [Mechanism Frame in St37: From Design to Welding](https://hyperfabgroup.github.io/en/portfolio/mechanism-frame-st37/) ([Persian: طراحی و ساخت فریم مکانیزم از قوطی و ورق St37](https://hyperfabgroup.github.io/portfolio/mechanism-frame-st37/)): A mechanism frame in St37 box section and sheet, designed and built by HyperFab: tube laser cutting, sheet cutting and bending, TIG welding and rivet nuts.
 
 ## Services on the main website (hyperfab.ir)
@@ -104,6 +104,7 @@ Key facts:
 
 ## Optional
 
+- [Video blog](https://hyperfabgroup.github.io/en/video-blog/) ([فارسی](https://hyperfabgroup.github.io/video-blog/), [العربية](https://hyperfabgroup.github.io/ar/video-blog/))
 - [HyperFab videos on Aparat](https://www.aparat.com/v/poq88kr): Tekeyab, multi-colour printing, ordering guide and more
 - [HyperFab Academy](https://hyperfab.ir/academy/): Persian articles on choosing a manufacturing process
 - [Portfolio](https://hyperfab.ir/works/)

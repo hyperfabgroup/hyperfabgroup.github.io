@@ -26,6 +26,8 @@ def generate(pages,written,write,market):
     translations.update({en: ar for _, en, ar in LABELS.values() if en not in translations})
     from ordering_v34 import PORTFOLIO
     translations.update({en: ar for _, fa, en, ar in PORTFOLIO})
+    from portfolio_v35 import AR
+    translations.update(AR)
     for _, fa, en, ar in ITEMS:
         for source, target in zip(en, ar):
             translations.setdefault(source, target)
@@ -73,6 +75,6 @@ def generate(pages,written,write,market):
         src=re.sub(r'[ \t]+\n','\n',src)
         write('ar/'+slug+'index.html',src)
         urls.append(url)
-        if slug.rstrip('/') in market.slugs[:3]:
+        if slug.rstrip('/') in market.slugs[:3] + ['portfolio', 'video-blog']:
             urls.extend([market.SITE+'/'+slug,market.SITE+'/en/'+slug])
     return urls
